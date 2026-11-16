@@ -1,0 +1,1 @@
+Validation passed; fold: {'epsilon': -0.37943621407650685, 'nu': 3.7735199755535, 'eta': 0.9910842551712261, 'rho': 3.0, 'residual': -3.570060913560269e-15, 'energy_error': 7.638334409421077e-14, 'nodes': 4, 'end_time': 1.9822942570249522, 'steps': 123, 'rtol': 1e-13, 'full_interval': False}

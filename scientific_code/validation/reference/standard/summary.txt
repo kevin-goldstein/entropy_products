@@ -1,0 +1,31 @@
+task                                status      seconds   PASS   FAIL
+static_K                            PASS         0.948      3      0
+check_K_conservation                PASS        10.243      4      0
+check_K_dyonic4d                    PASS         3.364      3      0
+reduced_equations_check             PASS         3.648      6      0
+c3_exact                            PASS         4.738     42      0
+tuned_branch_bvp                    PASS         5.441    143      0
+test_tuned_branch_bvp               PASS         1.841     52      0
+toda_exact                          PASS         5.519     49      0
+quartic                             PASS         0.035      0      0
+half_interval_scan                  PASS         2.134      0      0
+orbit_scan                          PASS         0.596      0      0
+validate_core                       PASS         0.537      0      0
+plot_orbit                          PASS         2.838      0      0
+branch_trace                        PASS        74.738      5      0
+plot_branches                       PASS         0.937      1      0
+plot_deficit                        PASS         1.030      0      0
+plot_families                       PASS         1.052      0      0
+numerical_regime                    PASS         0.034      1      0
+plot_excess                         PASS        29.234      1      0
+check_static_virial                 PASS         4.424      0      0
+second_variation_control            PASS         1.722      0      0
+coupling_series_control             PASS         0.729      0      0
+toda_b2_control                     PASS         7.960      0      0
+general_translation_check           PASS         1.291      0      0
+fixed_coupling_control              PASS        27.546     18      0
+asymmetric_excess                   PASS         3.465      1      0
+asymmetric_branch_check             PASS        25.949      0      0
+asymmetric_collocation              PASS         0.707      1      0
+28 tasks passed, 0 failed; 222.722 seconds.
+PASS-marker totals exclude uncounted assertions and are not a count of independent methods.

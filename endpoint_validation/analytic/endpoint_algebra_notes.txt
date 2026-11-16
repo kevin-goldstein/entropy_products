@@ -1,0 +1,50 @@
+Analytic verification
+====================
+
+Liouville envelope: u=F'/F satisfies u'=K^2-u^2=-F^-2.
+Then h0'/h0=a+p u and phi0'=2a/alpha-q u.
+The metric equation reduces to
+  a^2(1+4/alpha^2)+pK^2=1/4,
+  2ap-4aq/alpha=0,
+  p^2-p+q^2=0.
+All are identities for the supplied p,q,K^2. The scalar equation is
+phi0''=q/F^2=V_alpha'/(8h0^2), since alpha*q+2p=2 and
+Qalpha^2 exp(alpha phiStar)=4p A^2. The Hamiltonian constraint
+reduces identically to V_alpha/h0^2=4p/F^2.
+
+Rho-forcing: write h/h0=1+u_r x^rho and phi-phi0=v_r x^rho.
+The independent leading metric, scalar, and constraint equations are
+  u_r(rho-1+2p)-2q v_r=0,
+  v_r rho(rho-1)-q(alpha v_r-2u_r)-beta H/2=0,
+  2(rho+1)(p u_r-q v_r)-H=0.
+The supplied u_r=-H/(rho^2-1) and
+v_r=H(2alpha beta-L)/(4alpha(rho^2-1)) satisfy all three.
+The stated rho>2 domain is equivalent to alpha*beta<-4.
+This local substitution verifies the coefficients, not by itself a
+convergence theorem or selection of a global matching branch.
+
+Physical ratios: from h~A x^p, M=2h', Sigma=2h phi',
+DeltaHat=h, and V~4p A^2 x^(2p-2), one obtains
+M^2/V -> p, Sigma/M -> -q/p=-alpha/2, DeltaHat^2/V ->0.
+If Hstar=SplusStar+SminusStar and gap=Hstar*x+O(x^2), then
+M*gap/T ->4p*SplusStar*Hstar, using T=h/(2Splus).
+
+Critical metric: with area radius Rho and m=p/(1-p)=4/alpha^2,
+ ds^2~-Ct Rho^(2m)dt^2+(1+m)^2 dRho^2+Rho^2 dOmega^2.
+Qalpha^2 exp(alpha phi)~p Rho^2 and phi~(2/alpha)log Rho+constant.
+Ricci scalar =2p(1-p)/Rho^2 to leading order.
+Kretschmann =4p^2(7-12p+7p^2)/Rho^4 to leading order.
+Proper radial distance grows linearly with Rho. A radial null affine
+parameter grows as Rho^(m+1), so both are infinite at the critical end.
+
+Regular horizon: for f=a^2, B=b_h, V=V(phi_h),
+f''=-2/B^2+4V/B^4 and f'b'/b=(B^2-V)/B^4.
+K_h=f''^2+4(f'b'/b)^2+4/B^4
+   =12/B^4-24V/B^6+20V^2/B^8.
+This is finite at finite positive B and finite phi_h.
+For a radial timelike geodesic of fixed normalized energy E,
+u^r_h=-E and phi'_h=V'(phi_h)/(4 DeltaHat B^2).
+The scalar contribution 2(u.grad phi)^2 is therefore
+E^2 V'(phi_h)^2/(8 DeltaHat^2 B^4), as supplied.
+It can diverge as DeltaHat->0 without a horizon scalar-polynomial
+curvature invariant diverging; the observer normalization changes.

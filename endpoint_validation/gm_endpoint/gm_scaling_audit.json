@@ -1,0 +1,503 @@
+{
+  "sources": {
+    "numerics/branch_parameters.json": "5f1c36a96ee70ff1ebbae5c901e5a181befe3bb168feca464ebad560da164643",
+    "numerics/endpoint_scaling_samples.csv": "858381da0a30b6f90eb5618f9fd4a90f8a51574cd5a83ea0ce5f8270d58d4953",
+    "numerics/endpoint_scaling_summary.json": "10000ce10603284b13b0a6aa3f58d07135461be920dad0aa08ab99aeeb417d0c",
+    "cold_family/numerics/full_orbit_samples.csv": "dc491a75f7cd52f899408bbc757f09f5fe88cb8c16484dc57e8405e8124e2f3e"
+  },
+  "method": "Post-processing of saved numerical ODE solutions; no ODE rerun.",
+  "definitions": {
+    "Q_dressed": "|Q_d| exp(alpha_d phi_infinity/2)",
+    "p": "4/(4+alpha_d^2)",
+    "area": "A_h=4 S_h (G=1)",
+    "inner_entropy": "eta S_ext^2/Splus, inherited from the matched interior"
+  },
+  "limits": {
+    "M_over_Qdressed": "sqrt(p)",
+    "Sigma_over_M": "-alpha_d/2",
+    "area_over_Qdressed_squared": "0",
+    "T_Qdressed_and_TM_power_in_gap": "2p-1",
+    "area_over_Qdressed_squared_power_in_gap": "2(1-p)"
+  },
+  "limitations": [
+    "These are asymptotic observable ratios, not a test of convergence of the full metric or fields.",
+    "Inner entropy and horizon areas use the exact product relation; they do not independently test inner regularity.",
+    "Agreement at the last sample is limited by the numerical error of the saved ODE solution.",
+    "Dimensionful T tends to zero at fixed bare charges; T Q_dressed and TM diverge for |alpha_d|>2.",
+    "Identifying the complete limiting geometry as Gibbons-Maeda requires additional analysis."
+  ],
+  "branches": [
+    {
+      "branch": "deficit",
+      "alpha_dominant": 4.893760362084361,
+      "p": 0.14311838255785278,
+      "target_mass_ratio": 0.3783099028017279,
+      "target_scalar_ratio": -2.4468801810421805,
+      "temperature_dimensionless_power": -0.7137632348842944,
+      "normalized_area_power": 1.7137632348842944,
+      "samples": 701,
+      "phi_range": [
+        0.5,
+        18.000000000000014
+      ],
+      "gap_range": [
+        7.128466172541789e-22,
+        6.110173432893041
+      ],
+      "fit_windows": [
+        {
+          "gap_range": [
+            1e-08,
+            0.0001
+          ],
+          "sample_count": 129,
+          "phi_range": [
+            4.175000000000003,
+            7.375000000000006
+          ],
+          "max_relative_mass_error": 3.4538674486883636e-05,
+          "max_relative_scalar_error": 4.030600308069232e-05,
+          "fits": {
+            "T_Qdressed": {
+              "slope": -0.7137630839204215,
+              "intercept": -1.9828754962972033,
+              "max_log_residual": 1.644890841312474e-06,
+              "expected": -0.7137632348842944,
+              "slope_minus_expected": 1.5096387284696533e-07
+            },
+            "TM": {
+              "slope": -0.7137611018203751,
+              "intercept": -2.9548858610970283,
+              "max_log_residual": 2.324144355103641e-05,
+              "expected": -0.7137632348842944,
+              "slope_minus_expected": 2.1330639192740364e-06
+            },
+            "area_plus_over_Qdressed_squared": {
+              "slope": 1.7137627727433353,
+              "intercept": 0.7632779360322921,
+              "max_log_residual": 5.035452026902476e-06,
+              "expected": 1.7137632348842944,
+              "slope_minus_expected": -4.621409590566117e-07
+            },
+            "area_minus_over_Qdressed_squared": {
+              "slope": 1.7137614957463547,
+              "intercept": -3.5947043344570595,
+              "max_log_residual": 1.894950590042299e-05,
+              "expected": 1.7137632348842944,
+              "slope_minus_expected": -1.7391379396602957e-06
+            },
+            "T_bare_scale": {
+              "slope": 0.14311798320200095,
+              "intercept": -3.9562092085551934,
+              "max_log_residual": 4.351348640074804e-06,
+              "expected": 0.14311838255785278,
+              "slope_minus_expected": -3.993558518322615e-07
+            }
+          }
+        },
+        {
+          "gap_range": [
+            1e-10,
+            1e-06
+          ],
+          "sample_count": 129,
+          "phi_range": [
+            5.800000000000004,
+            9.000000000000007
+          ],
+          "max_relative_mass_error": 3.33464946544737e-07,
+          "max_relative_scalar_error": 3.891609118289452e-07,
+          "fits": {
+            "T_Qdressed": {
+              "slope": -0.7137632334267615,
+              "intercept": -1.982877843330348,
+              "max_log_residual": 1.5881116866012235e-08,
+              "expected": -0.7137632348842944,
+              "slope_minus_expected": 1.4575328721733172e-09
+            },
+            "TM": {
+              "slope": -0.7137632142896866,
+              "intercept": -2.954919023811687,
+              "max_log_residual": 2.2439645697147625e-07,
+              "expected": -0.7137632348842944,
+              "slope_minus_expected": 2.0594607796908804e-08
+            },
+            "area_plus_over_Qdressed_squared": {
+              "slope": 1.7137632304223946,
+              "intercept": 0.7632851209310907,
+              "max_log_residual": 4.861636426767291e-08,
+              "expected": 1.7137632348842944,
+              "slope_minus_expected": -4.461899738572583e-09
+            },
+            "area_minus_over_Qdressed_squared": {
+              "slope": 1.713763218093177,
+              "intercept": -3.5946772961047273,
+              "max_log_residual": 1.829541105280441e-07,
+              "expected": 1.7137632348842944,
+              "slope_minus_expected": -1.6791117385395182e-08
+            },
+            "T_bare_scale": {
+              "slope": 0.1431183787021314,
+              "intercept": -3.956202999775553,
+              "max_log_residual": 4.2011504275407674e-08,
+              "expected": 0.14311838255785278,
+              "slope_minus_expected": -3.855721381063049e-09
+            }
+          }
+        },
+        {
+          "gap_range": [
+            1e-12,
+            1e-08
+          ],
+          "sample_count": 129,
+          "phi_range": [
+            7.400000000000006,
+            10.600000000000009
+          ],
+          "max_relative_mass_error": 3.457807151718839e-09,
+          "max_relative_scalar_error": 4.035336953478463e-09,
+          "fits": {
+            "T_Qdressed": {
+              "slope": -0.7137632348691804,
+              "intercept": -1.9828778726636802,
+              "max_log_residual": 1.6467183172608202e-10,
+              "expected": -0.7137632348842944,
+              "slope_minus_expected": 1.511402114573457e-11
+            },
+            "TM": {
+              "slope": -0.713763234670741,
+              "intercept": -2.9549194382851116,
+              "max_log_residual": 2.3268338367188335e-09,
+              "expected": -0.7137632348842944,
+              "slope_minus_expected": 2.1355339718809319e-10
+            },
+            "area_plus_over_Qdressed_squared": {
+              "slope": 1.713763234838028,
+              "intercept": 0.7632852107283412,
+              "max_log_residual": 5.041123074533971e-10,
+              "expected": 1.7137632348842944,
+              "slope_minus_expected": -4.626632410520415e-11
+            },
+            "area_minus_over_Qdressed_squared": {
+              "slope": 1.7137632347101828,
+              "intercept": -3.5946769581777787,
+              "max_log_residual": 1.897120682770037e-09,
+              "expected": 1.7137632348842944,
+              "slope_minus_expected": -1.7411161401525987e-10
+            },
+            "T_bare_scale": {
+              "slope": 0.14311838251787232,
+              "intercept": -3.95620292217784,
+              "max_log_residual": 4.3563064267004847e-10,
+              "expected": 0.14311838255785278,
+              "slope_minus_expected": -3.998046338438144e-11
+            }
+          }
+        }
+      ],
+      "last_sample": {
+        "branch": "deficit",
+        "phi_infinity": 18.000000000000014,
+        "gap_over_Sext": 7.128466172541789e-22,
+        "Q_dressed": 1.342759052943643e+19,
+        "mass": 5.079790468052482e+18,
+        "temperature": 1.2729252727956883e-05,
+        "scalar_charge": -1.2429638620124582e+19,
+        "mass_over_Qdressed": 0.3783099028017267,
+        "mass_ratio_relative_error": -3.1086244689504383e-15,
+        "Sigma_over_M": -2.446880181042177,
+        "scalar_ratio_relative_error": -1.4432899320127035e-15,
+        "area_plus_over_Qdressed_squared": 1.2317788190335245e-36,
+        "area_minus_over_Qdressed_squared": 1.5772255764601113e-38,
+        "T_Qdressed": 170923193376716.7,
+        "TM": 64661936672906.43,
+        "T_bare_scale": 1.8001881846751342e-05,
+        "constraint_relative": 8.578906090998098e-15
+      },
+      "sample_nearest_gap_1e_minus_12": {
+        "branch": "deficit",
+        "phi_infinity": 10.625000000000009,
+        "gap_over_Sext": 9.980305846336205e-13,
+        "Q_dressed": 195358452025.14328,
+        "mass": 73906036997.15326,
+        "temperature": 0.0002592894119521496,
+        "scalar_charge": -180839217187.63144,
+        "mass_over_Qdressed": 0.37830990280185733,
+        "mass_ratio_relative_error": 3.4217073618947325e-13,
+        "Sigma_over_M": -2.4468801810411924,
+        "scalar_ratio_relative_error": -4.0378811405616943e-13,
+        "area_plus_over_Qdressed_squared": 5.8192162891253895e-21,
+        "area_minus_over_Qdressed_squared": 7.451188983230971e-23,
+        "T_Qdressed": 50654378.14548163,
+        "TM": 19163052.87270568,
+        "T_bare_scale": 0.00036669060296247447,
+        "constraint_relative": 7.514792113792109e-15
+      },
+      "recommendation_relative_tolerance": 2e-05,
+      "first_sample_after_which_both_ratios_meet_tolerance": {
+        "branch": "deficit",
+        "phi_infinity": 4.425000000000003,
+        "gap_over_Sext": 4.8765325230205795e-05,
+        "Q_dressed": 50384.79898426159,
+        "mass": 19061.390819510918,
+        "temperature": 0.00326750200383379,
+        "scalar_charge": -46640.018748302085,
+        "mass_over_Qdressed": 0.3783163018168439,
+        "mass_ratio_relative_error": 1.691474388754166e-05,
+        "Sigma_over_M": -2.4468318807336007,
+        "scalar_ratio_relative_error": -1.973954791656407e-05,
+        "area_plus_over_Qdressed_squared": 8.748472197997446e-08,
+        "area_minus_over_Qdressed_squared": 1.1201819293086107e-09,
+        "T_Qdressed": 164.63243164383746,
+        "TM": 62.28313269861093,
+        "T_bare_scale": 0.004620945648903011,
+        "constraint_relative": 7.402255312238157e-16
+      },
+      "saved_reference_max_constraint": 5.056493901945995e-14,
+      "saved_max_mass_refinement_difference": 1.8784973576657649e-13,
+      "saved_max_scalar_ratio_refinement_difference": 4.269917752708352e-13
+    },
+    {
+      "branch": "excess",
+      "alpha_dominant": 2.6457513110645907,
+      "p": 0.36363636363636365,
+      "target_mass_ratio": 0.6030226891555273,
+      "target_scalar_ratio": -1.3228756555322954,
+      "temperature_dimensionless_power": -0.2727272727272727,
+      "normalized_area_power": 1.2727272727272727,
+      "samples": 701,
+      "phi_range": [
+        0.5,
+        18.000000000000014
+      ],
+      "gap_range": [
+        8.418467975696007e-16,
+        45.67397010273655
+      ],
+      "fit_windows": [
+        {
+          "gap_range": [
+            1e-08,
+            0.0001
+          ],
+          "sample_count": 177,
+          "phi_range": [
+            5.750000000000004,
+            10.15000000000001
+          ],
+          "max_relative_mass_error": 1.411915340998604e-05,
+          "max_relative_scalar_error": 2.2186879918062452e-05,
+          "fits": {
+            "T_Qdressed": {
+              "slope": -0.2727274794622626,
+              "intercept": -2.5567677818225643,
+              "max_log_residual": 2.2795433207711824e-06,
+              "expected": -0.2727272727272727,
+              "slope_minus_expected": -2.067349899048665e-07
+            },
+            "TM": {
+              "slope": -0.27272667534113404,
+              "intercept": -3.0625555505927275,
+              "max_log_residual": 6.586992825852178e-06,
+              "expected": -0.2727272727272727,
+              "slope_minus_expected": 5.97386138667666e-07
+            },
+            "area_plus_over_Qdressed_squared": {
+              "slope": 1.2727270513981348,
+              "intercept": 1.2619686416850833,
+              "max_log_residual": 2.4404669627386966e-06,
+              "expected": 1.2727272727272727,
+              "slope_minus_expected": -2.2132913790606779e-07
+            },
+            "area_minus_over_Qdressed_squared": {
+              "slope": 1.2727252348045526,
+              "intercept": -2.259155464436926,
+              "max_log_residual": 2.247096410634697e-05,
+              "expected": 1.2727272727272727,
+              "slope_minus_expected": -2.037922720132812e-06
+            },
+            "T_bare_scale": {
+              "slope": 0.36363559208840923,
+              "intercept": -4.077029994369847,
+              "max_log_residual": 8.507401088042599e-06,
+              "expected": 0.36363636363636365,
+              "slope_minus_expected": -7.715479544145865e-07
+            }
+          }
+        },
+        {
+          "gap_range": [
+            1e-10,
+            1e-06
+          ],
+          "sample_count": 178,
+          "phi_range": [
+            7.950000000000006,
+            12.37500000000001
+          ],
+          "max_relative_mass_error": 1.4575211282341627e-07,
+          "max_relative_scalar_error": 2.2903899044024456e-07,
+          "fits": {
+            "T_Qdressed": {
+              "slope": -0.27272727484077586,
+              "intercept": -2.5567645631326936,
+              "max_log_residual": 2.3594696418882677e-08,
+              "expected": -0.2727272727272727,
+              "slope_minus_expected": -2.11350315026948e-09
+            },
+            "TM": {
+              "slope": -0.27272726662002256,
+              "intercept": -3.062564851392385,
+              "max_log_residual": 6.818001363484427e-08,
+              "expected": -0.2727272727272727,
+              "slope_minus_expected": 6.107250150044763e-09
+            },
+            "area_plus_over_Qdressed_squared": {
+              "slope": 1.2727272704645722,
+              "intercept": 1.2619720875935592,
+              "max_log_residual": 2.526030584704131e-08,
+              "expected": 1.2727272727272727,
+              "slope_minus_expected": -2.2627004714337318e-09
+            },
+            "area_minus_over_Qdressed_squared": {
+              "slope": 1.2727272518930872,
+              "intercept": -2.2591237356946685,
+              "max_log_residual": 2.3258836279183015e-07,
+              "expected": 1.2727272727272727,
+              "slope_minus_expected": -2.0834185487927925e-08
+            },
+            "T_bare_scale": {
+              "slope": 0.363636355748639,
+              "intercept": -4.077017982017293,
+              "max_log_residual": 8.805686224633291e-08,
+              "expected": 0.36363636363636365,
+              "slope_minus_expected": -7.887724640109894e-09
+            }
+          }
+        },
+        {
+          "gap_range": [
+            1e-12,
+            1e-08
+          ],
+          "sample_count": 177,
+          "phi_range": [
+            10.175000000000008,
+            14.575000000000012
+          ],
+          "max_relative_mass_error": 1.428408280546023e-09,
+          "max_relative_scalar_error": 2.2446573488821286e-09,
+          "fits": {
+            "T_Qdressed": {
+              "slope": -0.27272727274818737,
+              "intercept": -2.556764520571433,
+              "max_log_residual": 2.3061730303197692e-10,
+              "expected": -0.2727272727272727,
+              "slope_minus_expected": -2.0914658893644855e-11
+            },
+            "TM": {
+              "slope": -0.27272727266683605,
+              "intercept": -3.0625649743788235,
+              "max_log_residual": 6.664082619067813e-10,
+              "expected": -0.2727272727272727,
+              "slope_minus_expected": 6.043665568000733e-11
+            },
+            "area_plus_over_Qdressed_squared": {
+              "slope": 1.2727272727048797,
+              "intercept": 1.2619721331592757,
+              "max_log_residual": 2.468958371082408e-10,
+              "expected": 1.2727272727272727,
+              "slope_minus_expected": -2.2392976362084482e-11
+            },
+            "area_minus_over_Qdressed_squared": {
+              "slope": 1.2727272725210963,
+              "intercept": -2.259123316140574,
+              "max_log_residual": 2.2733637194960465e-09,
+              "expected": 1.2727272727272727,
+              "slope_minus_expected": -2.0617640927866887e-10
+            },
+            "T_bare_scale": {
+              "slope": 0.36363636355830664,
+              "intercept": -4.077017823176078,
+              "max_log_residual": 8.606839685398882e-10,
+              "expected": 0.36363636363636365,
+              "slope_minus_expected": -7.805700530383319e-11
+            }
+          }
+        }
+      ],
+      "last_sample": {
+        "branch": "excess",
+        "phi_infinity": 18.000000000000014,
+        "gap_over_Sext": 8.418467975696007e-16,
+        "Q_dressed": 31033570965.786068,
+        "mass": 18713947417.886925,
+        "temperature": 3.2290859058786786e-08,
+        "scalar_charge": -24756225458.035492,
+        "mass_over_Qdressed": 0.6030226891555182,
+        "mass_ratio_relative_error": -1.509903313490213e-14,
+        "Sigma_over_M": -1.3228756555323713,
+        "scalar_ratio_relative_error": 5.750955267558311e-14,
+        "area_plus_over_Qdressed_squared": 2.301444598108797e-19,
+        "area_minus_over_Qdressed_squared": 6.804687773898142e-21,
+        "T_Qdressed": 1002.1006661470557,
+        "TM": 604.2894385045336,
+        "T_bare_scale": 5.5929408509864443e-08,
+        "constraint_relative": 4.306821987786437e-14
+      },
+      "sample_nearest_gap_1e_minus_12": {
+        "branch": "excess",
+        "phi_infinity": 14.600000000000012,
+        "gap_over_Sext": 9.880945715388203e-13,
+        "Q_dressed": 345518989.16018397,
+        "mass": 208355789.99770403,
+        "temperature": 4.2197353776966404e-07,
+        "scalar_charge": -275628802.2770977,
+        "mass_over_Qdressed": 0.6030226891556153,
+        "mass_ratio_relative_error": 1.461053500406706e-13,
+        "Sigma_over_M": -1.322875655531987,
+        "scalar_ratio_relative_error": -2.3314683517128287e-13,
+        "area_plus_over_Qdressed_squared": 1.856607871194406e-15,
+        "area_minus_over_Qdressed_squared": 5.489437761142369e-17,
+        "T_Qdressed": 145.79987022252104,
+        "TM": 87.92062982012435,
+        "T_bare_scale": 7.308796068666427e-07,
+        "constraint_relative": 4.391896402271922e-15
+      },
+      "recommendation_relative_tolerance": 5e-06,
+      "first_sample_after_which_both_ratios_meet_tolerance": {
+        "branch": "excess",
+        "phi_infinity": 6.475000000000005,
+        "gap_over_Sext": 2.1387431075637534e-05,
+        "Q_dressed": 7421.922946910812,
+        "mass": 4475.601933750509,
+        "temperature": 0.00019619484390325144,
+        "scalar_charge": -5920.635739594463,
+        "mass_over_Qdressed": 0.6030245754051333,
+        "mass_ratio_relative_error": 3.1279911021364626e-06,
+        "Sigma_over_M": -1.3228691530734573,
+        "scalar_ratio_relative_error": -4.915396855986742e-06,
+        "area_plus_over_Qdressed_squared": 4.023765662836324e-06,
+        "area_minus_over_Qdressed_squared": 1.1896995283664933e-07,
+        "T_Qdressed": 1.4561430140311267,
+        "TM": 0.8780900227652713,
+        "T_bare_scale": 0.00033981943782347647,
+        "constraint_relative": 9.486018731505788e-15
+      },
+      "saved_reference_max_constraint": 6.289396273359034e-14,
+      "saved_max_mass_refinement_difference": 2.19824158875781e-14,
+      "saved_max_scalar_ratio_refinement_difference": 3.1530333899354446e-14
+    }
+  ],
+  "symmetric_large_area_check": {
+    "temperature": 9.999999999999976e-07,
+    "mass": 39788.73577297392,
+    "TM": 0.03978873577297383,
+    "TM_expected": 0.039788735772973836,
+    "TM_relative_error": -1.1102230246251565e-16,
+    "outer_area_over_16piM2": 0.9999999990408599,
+    "Sigma_over_M": -1.7661021446047357e-09,
+    "limitation": "Checks leading Schwarzschild observable ratios for this recorded symmetric orbit, not full geometry."
+  }
+}

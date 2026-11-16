@@ -1,0 +1,333 @@
+{
+  "mode": "standard",
+  "utc_started": "2026-11-11T12:05:44Z",
+  "environment": {
+    "python": "3.13.18",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "packages": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "sympy": "1.14.0",
+      "mpmath": "1.3.0",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "tasks": [
+    {
+      "task": "static_K",
+      "script": "scripts/static_K.py",
+      "exit_code": 0,
+      "seconds": 0.948,
+      "pass_markers": 3,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "static_K.log"
+    },
+    {
+      "task": "check_K_conservation",
+      "script": "scripts/check_K_conservation.py",
+      "exit_code": 0,
+      "seconds": 10.243,
+      "pass_markers": 4,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "check_K_conservation.log"
+    },
+    {
+      "task": "check_K_dyonic4d",
+      "script": "scripts/check_K_dyonic4d.py",
+      "exit_code": 0,
+      "seconds": 3.364,
+      "pass_markers": 3,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "check_K_dyonic4d.log"
+    },
+    {
+      "task": "reduced_equations_check",
+      "script": "scripts/reduced_equations_check.py",
+      "exit_code": 0,
+      "seconds": 3.648,
+      "pass_markers": 6,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "reduced_equations_check.log"
+    },
+    {
+      "task": "c3_exact",
+      "script": "scripts/c3_exact.py",
+      "exit_code": 0,
+      "seconds": 4.738,
+      "pass_markers": 42,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "c3_exact.log"
+    },
+    {
+      "task": "tuned_branch_bvp",
+      "script": "scripts/tuned_branch_bvp.py",
+      "exit_code": 0,
+      "seconds": 5.441,
+      "pass_markers": 143,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "tuned_branch_bvp.log"
+    },
+    {
+      "task": "test_tuned_branch_bvp",
+      "script": "scripts/test_tuned_branch_bvp.py",
+      "exit_code": 0,
+      "seconds": 1.841,
+      "pass_markers": 52,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "test_tuned_branch_bvp.log"
+    },
+    {
+      "task": "toda_exact",
+      "script": "scripts/toda_exact.py",
+      "exit_code": 0,
+      "seconds": 5.519,
+      "pass_markers": 49,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "toda_exact.log"
+    },
+    {
+      "task": "quartic",
+      "script": "calculations/quartic.py",
+      "exit_code": 0,
+      "seconds": 0.035,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "quartic.log"
+    },
+    {
+      "task": "half_interval_scan",
+      "script": "calculations/half_interval_scan.py",
+      "exit_code": 0,
+      "seconds": 2.134,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "half_interval_scan.log"
+    },
+    {
+      "task": "orbit_scan",
+      "script": "calculations/orbit_scan.py",
+      "exit_code": 0,
+      "seconds": 0.596,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "orbit_scan.log"
+    },
+    {
+      "task": "validate_core",
+      "script": "calculations/validate_core.py",
+      "exit_code": 0,
+      "seconds": 0.537,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "validate_core.log"
+    },
+    {
+      "task": "plot_orbit",
+      "script": "calculations/plot_orbit.py",
+      "exit_code": 0,
+      "seconds": 2.838,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "plot_orbit.log"
+    },
+    {
+      "task": "branch_trace",
+      "script": "calculations/branch_trace.py",
+      "exit_code": 0,
+      "seconds": 74.738,
+      "pass_markers": 5,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "branch_trace.log"
+    },
+    {
+      "task": "plot_branches",
+      "script": "calculations/plot_branches.py",
+      "exit_code": 0,
+      "seconds": 0.937,
+      "pass_markers": 1,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "plot_branches.log"
+    },
+    {
+      "task": "plot_deficit",
+      "script": "calculations/plot_deficit.py",
+      "exit_code": 0,
+      "seconds": 1.03,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "plot_deficit.log"
+    },
+    {
+      "task": "plot_families",
+      "script": "calculations/plot_families.py",
+      "exit_code": 0,
+      "seconds": 1.052,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "plot_families.log"
+    },
+    {
+      "task": "numerical_regime",
+      "script": "calculations/numerical_regime.py",
+      "exit_code": 0,
+      "seconds": 0.034,
+      "pass_markers": 1,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "numerical_regime.log"
+    },
+    {
+      "task": "plot_excess",
+      "script": "calculations/plot_excess.py",
+      "exit_code": 0,
+      "seconds": 29.234,
+      "pass_markers": 1,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "plot_excess.log"
+    },
+    {
+      "task": "check_static_virial",
+      "script": "controls/check_static_virial.py",
+      "exit_code": 0,
+      "seconds": 4.424,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "check_static_virial.log"
+    },
+    {
+      "task": "second_variation_control",
+      "script": "controls/second_variation_control.py",
+      "exit_code": 0,
+      "seconds": 1.722,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "second_variation_control.log"
+    },
+    {
+      "task": "coupling_series_control",
+      "script": "controls/coupling_series_control.py",
+      "exit_code": 0,
+      "seconds": 0.729,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "coupling_series_control.log"
+    },
+    {
+      "task": "toda_b2_control",
+      "script": "controls/toda_b2_control.py",
+      "exit_code": 0,
+      "seconds": 7.96,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "toda_b2_control.log"
+    },
+    {
+      "task": "general_translation_check",
+      "script": "controls/general_translation_check.py",
+      "exit_code": 0,
+      "seconds": 1.291,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "general_translation_check.log"
+    },
+    {
+      "task": "fixed_coupling_control",
+      "script": "controls/fixed_coupling_control.py",
+      "exit_code": 0,
+      "seconds": 27.546,
+      "pass_markers": 18,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "fixed_coupling_control.log"
+    },
+    {
+      "task": "asymmetric_excess",
+      "script": "controls/asymmetric_excess.py",
+      "exit_code": 0,
+      "seconds": 3.465,
+      "pass_markers": 1,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "asymmetric_excess.log"
+    },
+    {
+      "task": "asymmetric_branch_check",
+      "script": "controls/asymmetric_branch_check.py",
+      "exit_code": 0,
+      "seconds": 25.949,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "asymmetric_branch_check.log"
+    },
+    {
+      "task": "asymmetric_collocation",
+      "script": "controls/asymmetric_collocation.py",
+      "exit_code": 0,
+      "seconds": 0.707,
+      "pass_markers": 1,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "asymmetric_collocation.log"
+    }
+  ],
+  "scope": "Only listed tasks were executed; no claim is made for omitted tasks.",
+  "total_seconds": 222.722,
+  "tasks_passed": 28,
+  "tasks_failed": 0,
+  "pass_markers": 330,
+  "fail_markers": 0
+}

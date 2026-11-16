@@ -1,0 +1,26 @@
+{
+  "figure": "Supplement Figure S5",
+  "revision": "1.0.0",
+  "reference_data_environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5"
+  },
+  "source_hashes": {
+    "integer_controls/reference_data/rho5_four_node_branch.csv": "401deb5370ac105b0226b61695c9015e7bea1fe11c0a0308a67f823a262f96bd",
+    "integer_controls/reference_data/validation.json": "fa8d8031336749d6cd3b2ec3e02cae8ee22b104ea00b374bcae79850aac1c0b5",
+    "integer_controls/plot_integer_return.py": "98f6ac29f93ba749141808cf7f98b73c0c20153abb6f6f495ac25452356ecd7e",
+    "figure_scripts/plot_integer_return.py": "0c55611fe607bc04ef12df780844d8d0ddaf7a74f1beb7563320edb4b1c60026",
+    "integer_controls/reference_data/rho5_four_node_branch_positive.csv": "bf9cf8e5632d8e098a85d0791d7dbd506ab8137ca441f17018af02096557d603"
+  },
+  "output": "figure_scripts/figures/fold_return.pdf",
+  "output_sha256": "9c0fb5425b2ea2f081a838f9326e660c960d697a3cf554ca608bf767e35d8946",
+  "fresh_reproduction": "validation/integer_integration/positive_leg_update/summary.json",
+  "fresh_pdf_byte_identical_to_reference": false,
+  "visual_review": "The two-leg figure was inspected; both legs, the fold, the integer return and both endpoints are legible.",
+  "positive_leg_reference_environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "fresh_reproduction_note": "The fresh integers-mode run passes; its PDF is plotted from freshly solved records, which differ from the reference records only at the 1e-12 level, so the bytes differ."
+}

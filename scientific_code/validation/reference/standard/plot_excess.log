@@ -1,0 +1,3 @@
+interior zeros of phi at b = [np.float64(0.8297138710259238), np.float64(2.0914159077716685)]  min phi = -0.19639618910629364
+branch nu range 1.791289500144885 2.3721188646630242  eta range 0.9244916697122681 1.2103569487213484
+[PASS] Generated excess profile and coupling-product figure

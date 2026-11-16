@@ -1,0 +1,63 @@
+{
+  "mode": "endpoints",
+  "utc_started": "2026-11-03T19:33:45Z",
+  "environment": {
+    "python": "3.14.3",
+    "implementation": "CPython",
+    "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "packages": {
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "sympy": "1.14.0",
+      "mpmath": "1.4.1",
+      "matplotlib": "3.10.8"
+    }
+  },
+  "tasks": [
+    {
+      "task": "endpoint_formulas",
+      "exit_code": 0,
+      "passed": true,
+      "timed_out": false,
+      "fail_markers": 0,
+      "seconds": 0.927,
+      "log": "endpoint_formulas.log",
+      "output": "endpoint_controls/endpoints.json"
+    },
+    {
+      "task": "endpoint_branches",
+      "exit_code": 0,
+      "passed": true,
+      "timed_out": false,
+      "fail_markers": 0,
+      "seconds": 19.02,
+      "log": "endpoint_branches.log",
+      "output": "endpoint_controls/branches_summary.json"
+    },
+    {
+      "task": "endpoint_validation",
+      "exit_code": 0,
+      "passed": true,
+      "timed_out": false,
+      "fail_markers": 0,
+      "seconds": 4.594,
+      "log": "endpoint_validation.log",
+      "output": "endpoint_controls/validation_summary.json"
+    },
+    {
+      "task": "plot_product_branches",
+      "exit_code": 0,
+      "passed": true,
+      "timed_out": false,
+      "fail_markers": 0,
+      "seconds": 15.03,
+      "log": "plot_product_branches.log",
+      "output": "figure_scripts/product_branches.pdf"
+    }
+  ],
+  "plot_data_source": "fresh outputs",
+  "scope": "Only listed tasks were executed. Supplied references are unchanged.",
+  "seconds": 39.573,
+  "passed": true
+}

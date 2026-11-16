@@ -1,0 +1,1750 @@
+[
+  {
+    "branch": "deficit",
+    "parameters": {
+      "branch": "deficit",
+      "phi_plus": "0.2",
+      "nu": "2.99634741419585323265568512579",
+      "eta": "0.999859966474219461219717844573",
+      "charges_squared": [
+        "1",
+        "1"
+      ]
+    },
+    "configuration": {
+      "name": "reference",
+      "rtol": 3e-14,
+      "atol": 1e-15,
+      "max_step": 0.025,
+      "horizon_offset": 0.0001,
+      "cutoff": 50.0
+    },
+    "alpha_dominant": 4.893760362084361,
+    "predicted_p": 0.14311838255785278,
+    "predicted_q": 0.35019353382362284,
+    "lambda_star": 5.819513669602899,
+    "r_star": 1.414979630126205,
+    "Splus_star": 55.52248798484517,
+    "Sminus_star": 0.7109351676229306,
+    "Dstar_over_Sext": 8.723529569403421,
+    "quadrature_error_estimate": 5.800960991539019e-15,
+    "max_relative_constraint": 5.056493901945995e-14,
+    "lambda_star_ref_disagreement": 4.440892098500626e-15,
+    "fit_windows": [
+      {
+        "gap_range": [
+          1e-08,
+          0.0001
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.14311798320200106,
+            "intercept": -4.302782798835169,
+            "max_residual": 4.351348636078001e-06
+          },
+          "mass": {
+            "slope": -0.8568790850223764,
+            "intercept": 1.3478969377381431,
+            "max_residual": 2.759279218267352e-05
+          },
+          "phi_infinity": {
+            "slope": -0.35019330891693196,
+            "intercept": 0.9481082565922228,
+            "max_residual": 2.45056522363285e-06
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-10,
+          1e-06
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.14311837870213143,
+            "intercept": -4.3027765900555295,
+            "max_residual": 4.201150005656018e-08
+          },
+          "mass": {
+            "slope": -0.8568815929918183,
+            "intercept": 1.34785756624385,
+            "max_residual": 2.6640794459353856e-07
+          },
+          "phi_infinity": {
+            "slope": -0.35019353165218264,
+            "intercept": 0.948104759971164,
+            "max_residual": 2.365976037310702e-08
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-12,
+          1e-08
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.14311838251787232,
+            "intercept": -4.302776512457814,
+            "max_residual": 4.356293104024189e-10
+          },
+          "mass": {
+            "slope": -0.8568816171886134,
+            "intercept": 1.3478570741727012,
+            "max_residual": 2.762458706229154e-09
+          },
+          "phi_infinity": {
+            "slope": -0.3501935338011066,
+            "intercept": 0.9481047162701807,
+            "max_residual": 2.453370839816671e-10
+          }
+        }
+      }
+    ],
+    "solver_evaluations": 31768,
+    "seconds": 0.21895289421081543,
+    "at_smallest_gap": {
+      "branch": "deficit",
+      "phi_infinity": 18.000000000000014,
+      "x": 7.964920399137295e-23,
+      "gap_excess": 4.478947391804127e-21,
+      "gap_over_Sext": 7.128466172541789e-22,
+      "temperature": 1.2729252727956883e-05,
+      "mass": 5.079790468052482e+18,
+      "scalar_charge": -1.2429638620124582e+19,
+      "DeltaHat": 0.0014135195632880907,
+      "Splus": 55.5224879848453,
+      "M2_over_V": 0.14311838255785192,
+      "Sigma_over_M": -2.446880181042177,
+      "Delta2_over_V": 1.1081727558468929e-44,
+      "M_T_power": 2.4958072674014304e-11,
+      "Mgap_over_T": 1787.3880544319252,
+      "Mgap_over_T_expected": 1787.388054431938,
+      "Mgap_over_T_relative": 0.9999999999999929,
+      "constraint_relative": 8.578906090998098e-15
+    },
+    "numerically_integrated_cutoff_increments": {
+      "20_to_30": 2.635543469092859e-25,
+      "30_to_40": 1.0454756023271568e-37,
+      "40_to_50": 4.1472252227261187e-50
+    },
+    "runtime_versions": {
+      "python": "3.11.14",
+      "numpy": "2.4.2",
+      "scipy": "1.17.1",
+      "mpmath": "1.3.0"
+    }
+  },
+  {
+    "branch": "deficit",
+    "parameters": {
+      "branch": "deficit",
+      "phi_plus": "0.2",
+      "nu": "2.99634741419585323265568512579",
+      "eta": "0.999859966474219461219717844573",
+      "charges_squared": [
+        "1",
+        "1"
+      ]
+    },
+    "configuration": {
+      "name": "accuracy",
+      "rtol": 2e-12,
+      "atol": 2e-14,
+      "max_step": 0.15,
+      "horizon_offset": 0.0001,
+      "cutoff": 50.0
+    },
+    "alpha_dominant": 4.893760362084361,
+    "predicted_p": 0.14311838255785278,
+    "predicted_q": 0.35019353382362284,
+    "lambda_star": 5.819513669603312,
+    "r_star": 1.4149796301261695,
+    "Splus_star": 55.52248798484911,
+    "Sminus_star": 0.7109351676228802,
+    "Dstar_over_Sext": 8.723529569404056,
+    "quadrature_error_estimate": 5.80096099153929e-15,
+    "max_relative_constraint": 3.927971364747772e-11,
+    "lambda_star_ref_disagreement": 9.29256671611256e-13,
+    "fit_windows": [
+      {
+        "gap_range": [
+          1e-08,
+          0.0001
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.143117983202001,
+            "intercept": -4.302782798835215,
+            "max_residual": 4.351348612985362e-06
+          },
+          "mass": {
+            "slope": -0.8568790850223751,
+            "intercept": 1.3478969377382533,
+            "max_residual": 2.7592792294584e-05
+          },
+          "phi_infinity": {
+            "slope": -0.35019330891693196,
+            "intercept": 0.9481082565922632,
+            "max_residual": 2.4505652165274228e-06
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-10,
+          1e-06
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.14311837870213065,
+            "intercept": -4.302776590055586,
+            "max_residual": 4.201150005656018e-08
+          },
+          "mass": {
+            "slope": -0.8568815929918184,
+            "intercept": 1.3478575662439298,
+            "max_residual": 2.664079605807501e-07
+          },
+          "phi_infinity": {
+            "slope": -0.3501935316521818,
+            "intercept": 0.9481047599712099,
+            "max_residual": 2.3659765702177538e-08
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-12,
+          1e-08
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.14311838251787137,
+            "intercept": -4.3027765124578785,
+            "max_residual": 4.356301985808386e-10
+          },
+          "mass": {
+            "slope": -0.8568816171886141,
+            "intercept": 1.3478570741727776,
+            "max_residual": 2.7624693643701903e-09
+          },
+          "phi_infinity": {
+            "slope": -0.35019353380110646,
+            "intercept": 0.9481047162702206,
+            "max_residual": 2.453388603385065e-10
+          }
+        }
+      }
+    ],
+    "solver_evaluations": 6511,
+    "seconds": 0.1334998607635498,
+    "at_smallest_gap": {
+      "branch": "deficit",
+      "phi_infinity": 18.000000000000014,
+      "x": 7.964920399137027e-23,
+      "gap_excess": 4.478947391804286e-21,
+      "gap_over_Sext": 7.128466172542042e-22,
+      "temperature": 1.2729252727955786e-05,
+      "mass": 5.079790468052661e+18,
+      "scalar_charge": -1.242963862012533e+19,
+      "DeltaHat": 0.001413519563288065,
+      "Splus": 55.522487984849086,
+      "M2_over_V": 0.143118382557862,
+      "Sigma_over_M": -2.446880181042238,
+      "Delta2_over_V": 1.1081727558468528e-44,
+      "M_T_power": 2.4958072674002297e-11,
+      "Mgap_over_T": 1787.3880544322058,
+      "Mgap_over_T_expected": 1787.388054432188,
+      "Mgap_over_T_relative": 1.00000000000001,
+      "constraint_relative": 1.0426670628072458e-13
+    },
+    "numerically_integrated_cutoff_increments": {
+      "20_to_30": 2.6355434690927027e-25,
+      "30_to_40": 1.045475602327275e-37,
+      "40_to_50": 4.1472252227270184e-50
+    },
+    "runtime_versions": {
+      "python": "3.11.14",
+      "numpy": "2.4.2",
+      "scipy": "1.17.1",
+      "mpmath": "1.3.0"
+    },
+    "comparison_to_reference": {
+      "x": 5.0182080713057076e-14,
+      "gap_excess": 1.1945999744966684e-13,
+      "temperature": 6.206146707654625e-14,
+      "mass": 1.8784973576657649e-13,
+      "M2_over_V": 3.7558844923069046e-13,
+      "Sigma_over_M": 4.269917752708352e-13
+    }
+  },
+  {
+    "branch": "deficit",
+    "parameters": {
+      "branch": "deficit",
+      "phi_plus": "0.2",
+      "nu": "2.99634741419585323265568512579",
+      "eta": "0.999859966474219461219717844573",
+      "charges_squared": [
+        "1",
+        "1"
+      ]
+    },
+    "configuration": {
+      "name": "step",
+      "rtol": 3e-14,
+      "atol": 1e-15,
+      "max_step": 0.05,
+      "horizon_offset": 0.0001,
+      "cutoff": 50.0
+    },
+    "alpha_dominant": 4.893760362084361,
+    "predicted_p": 0.14311838255785278,
+    "predicted_q": 0.35019353382362284,
+    "lambda_star": 5.81951366960291,
+    "r_star": 1.414979630126204,
+    "Splus_star": 55.52248798484527,
+    "Sminus_star": 0.7109351676229294,
+    "Dstar_over_Sext": 8.723529569403437,
+    "quadrature_error_estimate": 5.800960991539013e-15,
+    "max_relative_constraint": 6.643320177485143e-13,
+    "lambda_star_ref_disagreement": 2.0095036745715333e-14,
+    "fit_windows": [
+      {
+        "gap_range": [
+          1e-08,
+          0.0001
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.14311798320200103,
+            "intercept": -4.302782798835173,
+            "max_residual": 4.351348635189822e-06
+          },
+          "mass": {
+            "slope": -0.8568790850223763,
+            "intercept": 1.347896937738141,
+            "max_residual": 2.7592792186226234e-05
+          },
+          "phi_infinity": {
+            "slope": -0.35019330891693234,
+            "intercept": 0.9481082565922188,
+            "max_residual": 2.4505652262973854e-06
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-10,
+          1e-06
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.14311837870213048,
+            "intercept": -4.302776590055544,
+            "max_residual": 4.20115009447386e-08
+          },
+          "mass": {
+            "slope": -0.8568815929918181,
+            "intercept": 1.347857566243841,
+            "max_residual": 2.664079605807501e-07
+          },
+          "phi_infinity": {
+            "slope": -0.3501935316521818,
+            "intercept": 0.9481047599711743,
+            "max_residual": 2.3659763925820698e-08
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-12,
+          1e-08
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.14311838251787123,
+            "intercept": -4.302776512457835,
+            "max_residual": 4.356310867592583e-10
+          },
+          "mass": {
+            "slope": -0.8568816171886157,
+            "intercept": 1.347857074172655,
+            "max_residual": 2.7624658116565115e-09
+          },
+          "phi_infinity": {
+            "slope": -0.3501935338011067,
+            "intercept": 0.9481047162701788,
+            "max_residual": 2.453388603385065e-10
+          }
+        }
+      }
+    ],
+    "solver_evaluations": 17053,
+    "seconds": 0.16704297065734863,
+    "at_smallest_gap": {
+      "branch": "deficit",
+      "phi_infinity": 18.000000000000014,
+      "x": 7.96492039913667e-23,
+      "gap_excess": 4.478947391803783e-21,
+      "gap_over_Sext": 7.128466172541242e-22,
+      "temperature": 1.2729252727955792e-05,
+      "mass": 5.079790468052482e+18,
+      "scalar_charge": -1.2429638620124566e+19,
+      "DeltaHat": 0.0014135195632879688,
+      "Splus": 55.52248798484527,
+      "M2_over_V": 0.14311838255785192,
+      "Sigma_over_M": -2.446880181042174,
+      "Delta2_over_V": 1.1081727558467017e-44,
+      "M_T_power": 2.49580726740015e-11,
+      "Mgap_over_T": 1787.388054431941,
+      "Mgap_over_T_expected": 1787.3880544319443,
+      "Mgap_over_T_relative": 0.9999999999999982,
+      "constraint_relative": 1.0338681722524542e-14
+    },
+    "numerically_integrated_cutoff_increments": {
+      "20_to_30": 2.635543469092585e-25,
+      "30_to_40": 1.04547560232723e-37,
+      "40_to_50": 4.147225222726601e-50
+    },
+    "runtime_versions": {
+      "python": "3.11.14",
+      "numpy": "2.4.2",
+      "scipy": "1.17.1",
+      "mpmath": "1.3.0"
+    },
+    "comparison_to_reference": {
+      "x": 9.547918011776346e-15,
+      "gap_excess": 1.0658141036401503e-14,
+      "temperature": 7.105427357601002e-15,
+      "mass": 1.509903313490213e-14,
+      "M2_over_V": 3.019806626980426e-14,
+      "Sigma_over_M": 1.6431300764452317e-14
+    }
+  },
+  {
+    "branch": "deficit",
+    "parameters": {
+      "branch": "deficit",
+      "phi_plus": "0.2",
+      "nu": "2.99634741419585323265568512579",
+      "eta": "0.999859966474219461219717844573",
+      "charges_squared": [
+        "1",
+        "1"
+      ]
+    },
+    "configuration": {
+      "name": "offset",
+      "rtol": 3e-14,
+      "atol": 1e-15,
+      "max_step": 0.025,
+      "horizon_offset": 1e-05,
+      "cutoff": 50.0
+    },
+    "alpha_dominant": 4.893760362084361,
+    "predicted_p": 0.14311838255785278,
+    "predicted_q": 0.35019353382362284,
+    "lambda_star": 5.819513669602961,
+    "r_star": 1.4149796301261997,
+    "Splus_star": 55.52248798484576,
+    "Sminus_star": 0.7109351676229231,
+    "Dstar_over_Sext": 8.723529569403517,
+    "quadrature_error_estimate": 5.8009609915390575e-15,
+    "max_relative_constraint": 6.199354546299863e-14,
+    "lambda_star_ref_disagreement": 2.9976021664879227e-15,
+    "fit_windows": [
+      {
+        "gap_range": [
+          1e-08,
+          0.0001
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.14311798320200098,
+            "intercept": -4.302782798835176,
+            "max_residual": 4.351348636966179e-06
+          },
+          "mass": {
+            "slope": -0.8568790850223761,
+            "intercept": 1.34789693773816,
+            "max_residual": 2.759279218267352e-05
+          },
+          "phi_infinity": {
+            "slope": -0.35019330891693196,
+            "intercept": 0.9481082565922287,
+            "max_residual": 2.45056522363285e-06
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-10,
+          1e-06
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.14311837870213132,
+            "intercept": -4.3027765900555375,
+            "max_residual": 4.20115009447386e-08
+          },
+          "mass": {
+            "slope": -0.856881592991819,
+            "intercept": 1.34785756624385,
+            "max_residual": 2.664079463698954e-07
+          },
+          "phi_infinity": {
+            "slope": -0.350193531652183,
+            "intercept": 0.9481047599711624,
+            "max_residual": 2.365976303764228e-08
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-12,
+          1e-08
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.14311838251787193,
+            "intercept": -4.302776512457825,
+            "max_residual": 4.356328631160977e-10
+          },
+          "mass": {
+            "slope": -0.8568816171886124,
+            "intercept": 1.3478570741727272,
+            "max_residual": 2.7624800225112267e-09
+          },
+          "phi_infinity": {
+            "slope": -0.3501935338011067,
+            "intercept": 0.9481047162701856,
+            "max_residual": 2.453379721600868e-10
+          }
+        }
+      }
+    ],
+    "solver_evaluations": 32263,
+    "seconds": 0.2177867889404297,
+    "at_smallest_gap": {
+      "branch": "deficit",
+      "phi_infinity": 18.000000000000014,
+      "x": 7.964920399137401e-23,
+      "gap_excess": 4.478947391804232e-21,
+      "gap_over_Sext": 7.128466172541956e-22,
+      "temperature": 1.2729252727956822e-05,
+      "mass": 5.079790468052439e+18,
+      "scalar_charge": -1.2429638620124623e+19,
+      "DeltaHat": 0.0014135195632880957,
+      "Splus": 55.52248798484576,
+      "M2_over_V": 0.14311838255784948,
+      "Sigma_over_M": -2.446880181042206,
+      "Delta2_over_V": 1.1081727558469007e-44,
+      "M_T_power": 2.4958072674013377e-11,
+      "Mgap_over_T": 1787.3880544319607,
+      "Mgap_over_T_expected": 1787.3880544319754,
+      "Mgap_over_T_relative": 0.9999999999999918,
+      "constraint_relative": 5.279326781882645e-15
+    },
+    "numerically_integrated_cutoff_increments": {
+      "20_to_30": 2.635543469092889e-25,
+      "30_to_40": 1.0454756023271545e-37,
+      "40_to_50": 4.1472252227260954e-50
+    },
+    "runtime_versions": {
+      "python": "3.11.14",
+      "numpy": "2.4.2",
+      "scipy": "1.17.1",
+      "mpmath": "1.3.0"
+    },
+    "comparison_to_reference": {
+      "x": 1.2878587085651816e-14,
+      "gap_excess": 2.3092638912203256e-14,
+      "temperature": 6.217248937900877e-15,
+      "mass": 1.609823385706477e-14,
+      "M2_over_V": 3.219646771412954e-14,
+      "Sigma_over_M": 1.3322676295501878e-14
+    }
+  },
+  {
+    "branch": "deficit",
+    "parameters": {
+      "branch": "deficit",
+      "phi_plus": "0.2",
+      "nu": "2.99634741419585323265568512579",
+      "eta": "0.999859966474219461219717844573",
+      "charges_squared": [
+        "1",
+        "1"
+      ]
+    },
+    "configuration": {
+      "name": "cutoff30",
+      "rtol": 3e-14,
+      "atol": 1e-15,
+      "max_step": 0.025,
+      "horizon_offset": 0.0001,
+      "cutoff": 30.0
+    },
+    "alpha_dominant": 4.893760362084361,
+    "predicted_p": 0.14311838255785278,
+    "predicted_q": 0.35019353382362284,
+    "lambda_star": 5.819513669602899,
+    "r_star": 1.414979630126205,
+    "Splus_star": 55.52248798484517,
+    "Sminus_star": 0.7109351676229306,
+    "Dstar_over_Sext": 8.723529569403421,
+    "quadrature_error_estimate": 5.800960991539019e-15,
+    "max_relative_constraint": 5.056493901945995e-14,
+    "lambda_star_ref_disagreement": 4.440892098500626e-15,
+    "fit_windows": [
+      {
+        "gap_range": [
+          1e-08,
+          0.0001
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.14311798320200106,
+            "intercept": -4.302782798835169,
+            "max_residual": 4.351348636078001e-06
+          },
+          "mass": {
+            "slope": -0.8568790850223764,
+            "intercept": 1.3478969377381431,
+            "max_residual": 2.759279218267352e-05
+          },
+          "phi_infinity": {
+            "slope": -0.35019330891693196,
+            "intercept": 0.9481082565922228,
+            "max_residual": 2.45056522363285e-06
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-10,
+          1e-06
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.14311837870213143,
+            "intercept": -4.3027765900555295,
+            "max_residual": 4.201150005656018e-08
+          },
+          "mass": {
+            "slope": -0.8568815929918183,
+            "intercept": 1.34785756624385,
+            "max_residual": 2.6640794459353856e-07
+          },
+          "phi_infinity": {
+            "slope": -0.35019353165218264,
+            "intercept": 0.948104759971164,
+            "max_residual": 2.365976037310702e-08
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-12,
+          1e-08
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.14311838251787232,
+            "intercept": -4.302776512457814,
+            "max_residual": 4.356293104024189e-10
+          },
+          "mass": {
+            "slope": -0.8568816171886134,
+            "intercept": 1.3478570741727012,
+            "max_residual": 2.762458706229154e-09
+          },
+          "phi_infinity": {
+            "slope": -0.3501935338011066,
+            "intercept": 0.9481047162701807,
+            "max_residual": 2.453370839816671e-10
+          }
+        }
+      }
+    ],
+    "solver_evaluations": 19768,
+    "seconds": 0.16733813285827637,
+    "at_smallest_gap": {
+      "branch": "deficit",
+      "phi_infinity": 18.000000000000014,
+      "x": 7.964920399137286e-23,
+      "gap_excess": 4.478947391804122e-21,
+      "gap_over_Sext": 7.128466172541781e-22,
+      "temperature": 1.2729252727956883e-05,
+      "mass": 5.079790468052482e+18,
+      "scalar_charge": -1.2429638620124582e+19,
+      "DeltaHat": 0.0014135195632880907,
+      "Splus": 55.5224879848453,
+      "M2_over_V": 0.14311838255785192,
+      "Sigma_over_M": -2.446880181042177,
+      "Delta2_over_V": 1.1081727558468929e-44,
+      "M_T_power": 2.4958072674014304e-11,
+      "Mgap_over_T": 1787.388054431923,
+      "Mgap_over_T_expected": 1787.388054431938,
+      "Mgap_over_T_relative": 0.9999999999999916,
+      "constraint_relative": 8.578906090998098e-15
+    },
+    "numerically_integrated_cutoff_increments": {
+      "20_to_30": 2.635543469092859e-25
+    },
+    "runtime_versions": {
+      "python": "3.11.14",
+      "numpy": "2.4.2",
+      "scipy": "1.17.1",
+      "mpmath": "1.3.0"
+    },
+    "comparison_to_reference": {
+      "x": 0.0,
+      "gap_excess": 0.0,
+      "temperature": 0.0,
+      "mass": 0.0,
+      "M2_over_V": 0.0,
+      "Sigma_over_M": 0.0
+    }
+  },
+  {
+    "branch": "deficit",
+    "parameters": {
+      "branch": "deficit",
+      "phi_plus": "0.2",
+      "nu": "2.99634741419585323265568512579",
+      "eta": "0.999859966474219461219717844573",
+      "charges_squared": [
+        "1",
+        "1"
+      ]
+    },
+    "configuration": {
+      "name": "cutoff40",
+      "rtol": 3e-14,
+      "atol": 1e-15,
+      "max_step": 0.025,
+      "horizon_offset": 0.0001,
+      "cutoff": 40.0
+    },
+    "alpha_dominant": 4.893760362084361,
+    "predicted_p": 0.14311838255785278,
+    "predicted_q": 0.35019353382362284,
+    "lambda_star": 5.819513669602899,
+    "r_star": 1.414979630126205,
+    "Splus_star": 55.52248798484517,
+    "Sminus_star": 0.7109351676229306,
+    "Dstar_over_Sext": 8.723529569403421,
+    "quadrature_error_estimate": 5.800960991539019e-15,
+    "max_relative_constraint": 5.056493901945995e-14,
+    "lambda_star_ref_disagreement": 4.440892098500626e-15,
+    "fit_windows": [
+      {
+        "gap_range": [
+          1e-08,
+          0.0001
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.14311798320200106,
+            "intercept": -4.302782798835169,
+            "max_residual": 4.351348636078001e-06
+          },
+          "mass": {
+            "slope": -0.8568790850223764,
+            "intercept": 1.3478969377381431,
+            "max_residual": 2.759279218267352e-05
+          },
+          "phi_infinity": {
+            "slope": -0.35019330891693196,
+            "intercept": 0.9481082565922228,
+            "max_residual": 2.45056522363285e-06
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-10,
+          1e-06
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.14311837870213143,
+            "intercept": -4.3027765900555295,
+            "max_residual": 4.201150005656018e-08
+          },
+          "mass": {
+            "slope": -0.8568815929918183,
+            "intercept": 1.34785756624385,
+            "max_residual": 2.6640794459353856e-07
+          },
+          "phi_infinity": {
+            "slope": -0.35019353165218264,
+            "intercept": 0.948104759971164,
+            "max_residual": 2.365976037310702e-08
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-12,
+          1e-08
+        ],
+        "points": 129,
+        "fits": {
+          "temperature": {
+            "slope": 0.14311838251787232,
+            "intercept": -4.302776512457814,
+            "max_residual": 4.356293104024189e-10
+          },
+          "mass": {
+            "slope": -0.8568816171886134,
+            "intercept": 1.3478570741727012,
+            "max_residual": 2.762458706229154e-09
+          },
+          "phi_infinity": {
+            "slope": -0.3501935338011066,
+            "intercept": 0.9481047162701807,
+            "max_residual": 2.453370839816671e-10
+          }
+        }
+      }
+    ],
+    "solver_evaluations": 25768,
+    "seconds": 0.19033503532409668,
+    "at_smallest_gap": {
+      "branch": "deficit",
+      "phi_infinity": 18.000000000000014,
+      "x": 7.964920399137295e-23,
+      "gap_excess": 4.478947391804127e-21,
+      "gap_over_Sext": 7.128466172541789e-22,
+      "temperature": 1.2729252727956883e-05,
+      "mass": 5.079790468052482e+18,
+      "scalar_charge": -1.2429638620124582e+19,
+      "DeltaHat": 0.0014135195632880907,
+      "Splus": 55.5224879848453,
+      "M2_over_V": 0.14311838255785192,
+      "Sigma_over_M": -2.446880181042177,
+      "Delta2_over_V": 1.1081727558468929e-44,
+      "M_T_power": 2.4958072674014304e-11,
+      "Mgap_over_T": 1787.3880544319252,
+      "Mgap_over_T_expected": 1787.388054431938,
+      "Mgap_over_T_relative": 0.9999999999999929,
+      "constraint_relative": 8.578906090998098e-15
+    },
+    "numerically_integrated_cutoff_increments": {
+      "20_to_30": 2.635543469092859e-25,
+      "30_to_40": 1.0454756023271568e-37
+    },
+    "runtime_versions": {
+      "python": "3.11.14",
+      "numpy": "2.4.2",
+      "scipy": "1.17.1",
+      "mpmath": "1.3.0"
+    },
+    "comparison_to_reference": {
+      "x": 0.0,
+      "gap_excess": 0.0,
+      "temperature": 0.0,
+      "mass": 0.0,
+      "M2_over_V": 0.0,
+      "Sigma_over_M": 0.0
+    }
+  },
+  {
+    "branch": "excess",
+    "parameters": {
+      "branch": "excess",
+      "phi_plus": "0.442793662272939063178424564143",
+      "alpha1": "sqrt7",
+      "alpha2": "-2sqrt7",
+      "eta": "1.022053188018958700461866967316",
+      "charges_squared": [
+        "2",
+        "1"
+      ]
+    },
+    "configuration": {
+      "name": "reference",
+      "rtol": 3e-14,
+      "atol": 1e-15,
+      "max_step": 0.025,
+      "horizon_offset": 0.0001,
+      "cutoff": 50.0
+    },
+    "alpha_dominant": 2.6457513110645907,
+    "predicted_p": 0.36363636363636365,
+    "predicted_q": 0.48104569292083466,
+    "lambda_star": 2.692922268324133,
+    "r_star": 2.181389150241287,
+    "Splus_star": 55.412026976011354,
+    "Sminus_star": 1.6383689739932483,
+    "Dstar_over_Sext": 5.705562319436156,
+    "quadrature_error_estimate": 2.4071548531421773e-14,
+    "max_relative_constraint": 6.289396273359034e-14,
+    "lambda_star_ref_disagreement": 5.551115123125783e-15,
+    "fit_windows": [
+      {
+        "gap_range": [
+          1e-08,
+          0.0001
+        ],
+        "points": 177,
+        "fits": {
+          "temperature": {
+            "slope": 0.3636355920884089,
+            "intercept": -4.626336138703902,
+            "max_residual": 8.507401090263045e-06
+          },
+          "mass": {
+            "slope": -0.6363622674295432,
+            "intercept": 1.5637805881111735,
+            "max_residual": 1.5094393915227045e-05
+          },
+          "phi_infinity": {
+            "slope": -0.4810452659623656,
+            "intercept": 1.302461617912282,
+            "max_residual": 4.707817958582439e-06
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-10,
+          1e-06
+        ],
+        "points": 178,
+        "fits": {
+          "temperature": {
+            "slope": 0.36363635574863895,
+            "intercept": -4.62632412635135,
+            "max_residual": 8.805686135815449e-08
+          },
+          "mass": {
+            "slope": -0.6363636223686616,
+            "intercept": 1.5637592749589677,
+            "max_residual": 1.5623686877574983e-07
+          },
+          "phi_infinity": {
+            "slope": -0.48104568855593355,
+            "intercept": 1.3024549705281239,
+            "max_residual": 4.872881209649904e-08
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-12,
+          1e-08
+        ],
+        "points": 177,
+        "fits": {
+          "temperature": {
+            "slope": 0.36363636355830686,
+            "intercept": -4.626323967510126,
+            "max_residual": 8.60687521253567e-10
+          },
+          "mass": {
+            "slope": -0.6363636362251427,
+            "intercept": 1.563758993131302,
+            "max_residual": 1.5270984476956073e-09
+          },
+          "phi_infinity": {
+            "slope": -0.4810456928776391,
+            "intercept": 1.3024548826287299,
+            "max_residual": 4.76289230277871e-10
+          }
+        }
+      }
+    ],
+    "solver_evaluations": 31693,
+    "seconds": 0.21405291557312012,
+    "at_smallest_gap": {
+      "branch": "excess",
+      "phi_infinity": 18.000000000000014,
+      "x": 1.3907386639404408e-16,
+      "gap_excess": 7.934219144078253e-15,
+      "gap_over_Sext": 8.418467975696007e-16,
+      "temperature": 3.2290859058786786e-08,
+      "mass": 18713947417.886925,
+      "scalar_charge": -24756225458.035492,
+      "DeltaHat": 3.578603906488161e-06,
+      "Splus": 55.41202697601156,
+      "M2_over_V": 0.36363636363635277,
+      "Sigma_over_M": -1.3228756555323713,
+      "Delta2_over_V": 1.3297308965730253e-32,
+      "M_T_power": 0.00145564241995715,
+      "Mgap_over_T": 4598.222660907147,
+      "Mgap_over_T_expected": 4598.222660907322,
+      "Mgap_over_T_relative": 0.9999999999999618,
+      "constraint_relative": 4.306821987786437e-14
+    },
+    "numerically_integrated_cutoff_increments": {
+      "20_to_30": 2.1757991032313778e-18,
+      "30_to_40": 2.039318783205595e-27,
+      "40_to_50": 1.9113993995856615e-36
+    },
+    "runtime_versions": {
+      "python": "3.11.14",
+      "numpy": "2.4.2",
+      "scipy": "1.17.1",
+      "mpmath": "1.3.0"
+    }
+  },
+  {
+    "branch": "excess",
+    "parameters": {
+      "branch": "excess",
+      "phi_plus": "0.442793662272939063178424564143",
+      "alpha1": "sqrt7",
+      "alpha2": "-2sqrt7",
+      "eta": "1.022053188018958700461866967316",
+      "charges_squared": [
+        "2",
+        "1"
+      ]
+    },
+    "configuration": {
+      "name": "accuracy",
+      "rtol": 2e-12,
+      "atol": 2e-14,
+      "max_step": 0.15,
+      "horizon_offset": 0.0001,
+      "cutoff": 50.0
+    },
+    "alpha_dominant": 2.6457513110645907,
+    "predicted_p": 0.36363636363636365,
+    "predicted_q": 0.48104569292083466,
+    "lambda_star": 2.6929222683242595,
+    "r_star": 2.1813891502411993,
+    "Splus_star": 55.412026976013955,
+    "Sminus_star": 1.6383689739931713,
+    "Dstar_over_Sext": 5.70556231943644,
+    "quadrature_error_estimate": 2.4071548531423805e-14,
+    "max_relative_constraint": 1.459367009194331e-11,
+    "lambda_star_ref_disagreement": 4.929390229335695e-13,
+    "fit_windows": [
+      {
+        "gap_range": [
+          1e-08,
+          0.0001
+        ],
+        "points": 177,
+        "fits": {
+          "temperature": {
+            "slope": 0.3636355920884085,
+            "intercept": -4.626336138703952,
+            "max_residual": 8.50740109292758e-06
+          },
+          "mass": {
+            "slope": -0.636362267429544,
+            "intercept": 1.5637805881112075,
+            "max_residual": 1.5094393916115223e-05
+          },
+          "phi_infinity": {
+            "slope": -0.48104526596236474,
+            "intercept": 1.3024616179123272,
+            "max_residual": 4.707817958582439e-06
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-10,
+          1e-06
+        ],
+        "points": 178,
+        "fits": {
+          "temperature": {
+            "slope": 0.363636355748639,
+            "intercept": -4.6263241263513875,
+            "max_residual": 8.805686313451133e-08
+          },
+          "mass": {
+            "slope": -0.636363622368662,
+            "intercept": 1.5637592749590088,
+            "max_residual": 1.5623686877574983e-07
+          },
+          "phi_infinity": {
+            "slope": -0.4810456885559333,
+            "intercept": 1.3024549705281547,
+            "max_residual": 4.872881653739114e-08
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-12,
+          1e-08
+        ],
+        "points": 177,
+        "fits": {
+          "temperature": {
+            "slope": 0.3636363635583064,
+            "intercept": -4.626323967510162,
+            "max_residual": 8.60696403037764e-10
+          },
+          "mass": {
+            "slope": -0.6363636362251422,
+            "intercept": 1.5637589931313598,
+            "max_residual": 1.5270984476956073e-09
+          },
+          "phi_infinity": {
+            "slope": -0.4810456928776395,
+            "intercept": 1.3024548826287492,
+            "max_residual": 4.762927829915498e-10
+          }
+        }
+      }
+    ],
+    "solver_evaluations": 6466,
+    "seconds": 0.13334298133850098,
+    "at_smallest_gap": {
+      "branch": "excess",
+      "phi_infinity": 18.000000000000014,
+      "x": 1.390738663940507e-16,
+      "gap_excess": 7.934219144078982e-15,
+      "gap_over_Sext": 8.41846797569678e-16,
+      "temperature": 3.2290859058786455e-08,
+      "mass": 18713947417.887455,
+      "scalar_charge": -24756225458.034046,
+      "DeltaHat": 3.5786039064882826e-06,
+      "Splus": 55.41202697601401,
+      "M2_over_V": 0.36363636363637336,
+      "Sigma_over_M": -1.3228756555322565,
+      "Delta2_over_V": 1.3297308965731153e-32,
+      "M_T_power": 0.001455642419957165,
+      "Mgap_over_T": 4598.222660907747,
+      "Mgap_over_T_expected": 4598.222660907742,
+      "Mgap_over_T_relative": 1.000000000000001,
+      "constraint_relative": 1.0500376257935833e-14
+    },
+    "numerically_integrated_cutoff_increments": {
+      "20_to_30": 2.1757991032313967e-18,
+      "30_to_40": 2.0393187832053953e-27,
+      "40_to_50": 1.9113993995850828e-36
+    },
+    "runtime_versions": {
+      "python": "3.11.14",
+      "numpy": "2.4.2",
+      "scipy": "1.17.1",
+      "mpmath": "1.3.0"
+    },
+    "comparison_to_reference": {
+      "x": 3.6193270602780103e-14,
+      "gap_excess": 8.01581023779363e-14,
+      "temperature": 2.4313884239290928e-14,
+      "mass": 2.0650148258027912e-14,
+      "M2_over_V": 4.1522341120980855e-14,
+      "Sigma_over_M": 3.1530333899354446e-14
+    }
+  },
+  {
+    "branch": "excess",
+    "parameters": {
+      "branch": "excess",
+      "phi_plus": "0.442793662272939063178424564143",
+      "alpha1": "sqrt7",
+      "alpha2": "-2sqrt7",
+      "eta": "1.022053188018958700461866967316",
+      "charges_squared": [
+        "2",
+        "1"
+      ]
+    },
+    "configuration": {
+      "name": "step",
+      "rtol": 3e-14,
+      "atol": 1e-15,
+      "max_step": 0.05,
+      "horizon_offset": 0.0001,
+      "cutoff": 50.0
+    },
+    "alpha_dominant": 2.6457513110645907,
+    "predicted_p": 0.36363636363636365,
+    "predicted_q": 0.48104569292083466,
+    "lambda_star": 2.692922268324133,
+    "r_star": 2.181389150241287,
+    "Splus_star": 55.412026976011354,
+    "Sminus_star": 1.6383689739932483,
+    "Dstar_over_Sext": 5.705562319436156,
+    "quadrature_error_estimate": 2.4071548531421773e-14,
+    "max_relative_constraint": 4.5423882216630026e-14,
+    "lambda_star_ref_disagreement": 5.551115123125783e-15,
+    "fit_windows": [
+      {
+        "gap_range": [
+          1e-08,
+          0.0001
+        ],
+        "points": 177,
+        "fits": {
+          "temperature": {
+            "slope": 0.3636355920884081,
+            "intercept": -4.6263361387039135,
+            "max_residual": 8.507401089374866e-06
+          },
+          "mass": {
+            "slope": -0.636362267429544,
+            "intercept": 1.563780588111157,
+            "max_residual": 1.5094393921444293e-05
+          },
+          "phi_infinity": {
+            "slope": -0.4810452659623645,
+            "intercept": 1.3024616179122936,
+            "max_residual": 4.70781795769426e-06
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-10,
+          1e-06
+        ],
+        "points": 178,
+        "fits": {
+          "temperature": {
+            "slope": 0.3636363557486386,
+            "intercept": -4.626324126351352,
+            "max_residual": 8.805686313451133e-08
+          },
+          "mass": {
+            "slope": -0.636363622368663,
+            "intercept": 1.5637592749589442,
+            "max_residual": 1.5623687055210667e-07
+          },
+          "phi_infinity": {
+            "slope": -0.4810456885559334,
+            "intercept": 1.30245497052812,
+            "max_residual": 4.872881298467746e-08
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-12,
+          1e-08
+        ],
+        "points": 177,
+        "fits": {
+          "temperature": {
+            "slope": 0.36363636355830675,
+            "intercept": -4.626323967510123,
+            "max_residual": 8.60687521253567e-10
+          },
+          "mass": {
+            "slope": -0.6363636362251416,
+            "intercept": 1.5637589931313363,
+            "max_residual": 1.5270931186250891e-09
+          },
+          "phi_infinity": {
+            "slope": -0.4810456928776393,
+            "intercept": 1.3024548826287203,
+            "max_residual": 4.762874539210316e-10
+          }
+        }
+      }
+    ],
+    "solver_evaluations": 17038,
+    "seconds": 0.16497087478637695,
+    "at_smallest_gap": {
+      "branch": "excess",
+      "phi_infinity": 18.000000000000014,
+      "x": 1.390738663940466e-16,
+      "gap_excess": 7.934219144078398e-15,
+      "gap_over_Sext": 8.41846797569616e-16,
+      "temperature": 3.2290859058786316e-08,
+      "mass": 18713947417.887257,
+      "scalar_charge": -24756225458.034004,
+      "DeltaHat": 3.5786039064880993e-06,
+      "Splus": 55.412026976011404,
+      "M2_over_V": 0.3636363636363657,
+      "Sigma_over_M": -1.3228756555322683,
+      "Delta2_over_V": 1.3297308965729793e-32,
+      "M_T_power": 0.0014556424199571388,
+      "Mgap_over_T": 4598.22266090738,
+      "Mgap_over_T_expected": 4598.222660907322,
+      "Mgap_over_T_relative": 1.0000000000000124,
+      "constraint_relative": 2.017873606398389e-14
+    },
+    "numerically_integrated_cutoff_increments": {
+      "20_to_30": 2.1757991032313027e-18,
+      "30_to_40": 2.039318783205155e-27,
+      "40_to_50": 1.9113993995850047e-36
+    },
+    "runtime_versions": {
+      "python": "3.11.14",
+      "numpy": "2.4.2",
+      "scipy": "1.17.1",
+      "mpmath": "1.3.0"
+    },
+    "comparison_to_reference": {
+      "x": 1.6653345369377348e-14,
+      "gap_excess": 1.687538997430238e-14,
+      "temperature": 4.551914400963142e-15,
+      "mass": 2.19824158875781e-14,
+      "M2_over_V": 4.418687638008123e-14,
+      "Sigma_over_M": 1.2434497875801753e-14
+    }
+  },
+  {
+    "branch": "excess",
+    "parameters": {
+      "branch": "excess",
+      "phi_plus": "0.442793662272939063178424564143",
+      "alpha1": "sqrt7",
+      "alpha2": "-2sqrt7",
+      "eta": "1.022053188018958700461866967316",
+      "charges_squared": [
+        "2",
+        "1"
+      ]
+    },
+    "configuration": {
+      "name": "offset",
+      "rtol": 3e-14,
+      "atol": 1e-15,
+      "max_step": 0.025,
+      "horizon_offset": 1e-05,
+      "cutoff": 50.0
+    },
+    "alpha_dominant": 2.6457513110645907,
+    "predicted_p": 0.36363636363636365,
+    "predicted_q": 0.48104569292083466,
+    "lambda_star": 2.692922268324131,
+    "r_star": 2.1813891502412885,
+    "Splus_star": 55.41202697601132,
+    "Sminus_star": 1.6383689739932494,
+    "Dstar_over_Sext": 5.705562319436152,
+    "quadrature_error_estimate": 2.407154853142172e-14,
+    "max_relative_constraint": 3.104073286850462e-14,
+    "lambda_star_ref_disagreement": 7.105427357601002e-15,
+    "fit_windows": [
+      {
+        "gap_range": [
+          1e-08,
+          0.0001
+        ],
+        "points": 177,
+        "fits": {
+          "temperature": {
+            "slope": 0.36363559208840907,
+            "intercept": -4.6263361387038975,
+            "max_residual": 8.507401092039402e-06
+          },
+          "mass": {
+            "slope": -0.636362267429544,
+            "intercept": 1.5637805881111635,
+            "max_residual": 1.5094393909897974e-05
+          },
+          "phi_infinity": {
+            "slope": -0.4810452659623653,
+            "intercept": 1.3024616179122896,
+            "max_residual": 4.707817955029725e-06
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-10,
+          1e-06
+        ],
+        "points": 178,
+        "fits": {
+          "temperature": {
+            "slope": 0.36363635574863934,
+            "intercept": -4.626324126351335,
+            "max_residual": 8.805686491086817e-08
+          },
+          "mass": {
+            "slope": -0.6363636223686616,
+            "intercept": 1.5637592749589666,
+            "max_residual": 1.562368723284635e-07
+          },
+          "phi_infinity": {
+            "slope": -0.4810456885559329,
+            "intercept": 1.3024549705281276,
+            "max_residual": 4.872882009010482e-08
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-12,
+          1e-08
+        ],
+        "points": 177,
+        "fits": {
+          "temperature": {
+            "slope": 0.36363636355830714,
+            "intercept": -4.62632396751012,
+            "max_residual": 8.606857448967276e-10
+          },
+          "mass": {
+            "slope": -0.6363636362251414,
+            "intercept": 1.563758993131341,
+            "max_residual": 1.527087789554571e-09
+          },
+          "phi_infinity": {
+            "slope": -0.4810456928776394,
+            "intercept": 1.3024548826287248,
+            "max_residual": 4.762874539210316e-10
+          }
+        }
+      }
+    ],
+    "solver_evaluations": 32188,
+    "seconds": 0.21521902084350586,
+    "at_smallest_gap": {
+      "branch": "excess",
+      "phi_infinity": 18.000000000000014,
+      "x": 1.390738663940473e-16,
+      "gap_excess": 7.934219144078434e-15,
+      "gap_over_Sext": 8.418467975696199e-16,
+      "temperature": 3.229085905878694e-08,
+      "mass": 18713947417.886494,
+      "scalar_charge": -24756225458.034622,
+      "DeltaHat": 3.578603906488161e-06,
+      "Splus": 55.4120269760113,
+      "M2_over_V": 0.363636363636336,
+      "Sigma_over_M": -1.3228756555323553,
+      "Delta2_over_V": 1.3297308965730253e-32,
+      "M_T_power": 0.0014556424199571286,
+      "Mgap_over_T": 4598.222660907125,
+      "Mgap_over_T_expected": 4598.222660907317,
+      "Mgap_over_T_relative": 0.9999999999999583,
+      "constraint_relative": 1.8603189118814024e-14
+    },
+    "numerically_integrated_cutoff_increments": {
+      "20_to_30": 2.1757991032313863e-18,
+      "30_to_40": 2.039318783205592e-27,
+      "40_to_50": 1.9113993995856615e-36
+    },
+    "runtime_versions": {
+      "python": "3.11.14",
+      "numpy": "2.4.2",
+      "scipy": "1.17.1",
+      "mpmath": "1.3.0"
+    },
+    "comparison_to_reference": {
+      "x": 7.993605777301127e-15,
+      "gap_excess": 8.104628079763643e-15,
+      "temperature": 1.0436096431476471e-14,
+      "mass": 1.84297022087776e-14,
+      "M2_over_V": 3.68594044175552e-14,
+      "Sigma_over_M": 1.4765966227514582e-14
+    }
+  },
+  {
+    "branch": "excess",
+    "parameters": {
+      "branch": "excess",
+      "phi_plus": "0.442793662272939063178424564143",
+      "alpha1": "sqrt7",
+      "alpha2": "-2sqrt7",
+      "eta": "1.022053188018958700461866967316",
+      "charges_squared": [
+        "2",
+        "1"
+      ]
+    },
+    "configuration": {
+      "name": "cutoff30",
+      "rtol": 3e-14,
+      "atol": 1e-15,
+      "max_step": 0.025,
+      "horizon_offset": 0.0001,
+      "cutoff": 30.0
+    },
+    "alpha_dominant": 2.6457513110645907,
+    "predicted_p": 0.36363636363636365,
+    "predicted_q": 0.48104569292083466,
+    "lambda_star": 2.692922268324133,
+    "r_star": 2.181389150241287,
+    "Splus_star": 55.412026976011354,
+    "Sminus_star": 1.6383689739932483,
+    "Dstar_over_Sext": 5.705562319436156,
+    "quadrature_error_estimate": 2.4071548531421773e-14,
+    "max_relative_constraint": 6.289396273359034e-14,
+    "lambda_star_ref_disagreement": 5.551115123125783e-15,
+    "fit_windows": [
+      {
+        "gap_range": [
+          1e-08,
+          0.0001
+        ],
+        "points": 177,
+        "fits": {
+          "temperature": {
+            "slope": 0.3636355920884089,
+            "intercept": -4.626336138703902,
+            "max_residual": 8.507401090263045e-06
+          },
+          "mass": {
+            "slope": -0.6363622674295432,
+            "intercept": 1.5637805881111735,
+            "max_residual": 1.5094393915227045e-05
+          },
+          "phi_infinity": {
+            "slope": -0.4810452659623656,
+            "intercept": 1.302461617912282,
+            "max_residual": 4.707817958582439e-06
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-10,
+          1e-06
+        ],
+        "points": 178,
+        "fits": {
+          "temperature": {
+            "slope": 0.36363635574863895,
+            "intercept": -4.62632412635135,
+            "max_residual": 8.805686135815449e-08
+          },
+          "mass": {
+            "slope": -0.6363636223686616,
+            "intercept": 1.5637592749589677,
+            "max_residual": 1.5623686877574983e-07
+          },
+          "phi_infinity": {
+            "slope": -0.48104568855593355,
+            "intercept": 1.3024549705281239,
+            "max_residual": 4.872881209649904e-08
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-12,
+          1e-08
+        ],
+        "points": 177,
+        "fits": {
+          "temperature": {
+            "slope": 0.3636363635583063,
+            "intercept": -4.626323967510132,
+            "max_residual": 8.606910739672458e-10
+          },
+          "mass": {
+            "slope": -0.636363636225142,
+            "intercept": 1.563758993131316,
+            "max_residual": 1.527096671338768e-09
+          },
+          "phi_infinity": {
+            "slope": -0.48104569287763865,
+            "intercept": 1.3024548826287352,
+            "max_residual": 4.762927829915498e-10
+          }
+        }
+      }
+    ],
+    "solver_evaluations": 19693,
+    "seconds": 0.16532683372497559,
+    "at_smallest_gap": {
+      "branch": "excess",
+      "phi_infinity": 18.000000000000014,
+      "x": 1.3907386639200478e-16,
+      "gap_excess": 7.93421914396191e-15,
+      "gap_over_Sext": 8.418467975572563e-16,
+      "temperature": 3.2290859058786786e-08,
+      "mass": 18713947417.886925,
+      "scalar_charge": -24756225458.035492,
+      "DeltaHat": 3.578603906488161e-06,
+      "Splus": 55.41202697601156,
+      "M2_over_V": 0.36363636363635277,
+      "Sigma_over_M": -1.3228756555323713,
+      "Delta2_over_V": 1.3297308965730253e-32,
+      "M_T_power": 0.00145564241995715,
+      "Mgap_over_T": 4598.222660839721,
+      "Mgap_over_T_expected": 4598.222660907322,
+      "Mgap_over_T_relative": 0.9999999999852984,
+      "constraint_relative": 4.306821987786437e-14
+    },
+    "numerically_integrated_cutoff_increments": {
+      "20_to_30": 2.1757991032313778e-18
+    },
+    "runtime_versions": {
+      "python": "3.11.14",
+      "numpy": "2.4.2",
+      "scipy": "1.17.1",
+      "mpmath": "1.3.0"
+    },
+    "comparison_to_reference": {
+      "x": 1.199040866595169e-14,
+      "gap_excess": 1.2212453270876722e-14,
+      "temperature": 0.0,
+      "mass": 0.0,
+      "M2_over_V": 0.0,
+      "Sigma_over_M": 0.0
+    }
+  },
+  {
+    "branch": "excess",
+    "parameters": {
+      "branch": "excess",
+      "phi_plus": "0.442793662272939063178424564143",
+      "alpha1": "sqrt7",
+      "alpha2": "-2sqrt7",
+      "eta": "1.022053188018958700461866967316",
+      "charges_squared": [
+        "2",
+        "1"
+      ]
+    },
+    "configuration": {
+      "name": "cutoff40",
+      "rtol": 3e-14,
+      "atol": 1e-15,
+      "max_step": 0.025,
+      "horizon_offset": 0.0001,
+      "cutoff": 40.0
+    },
+    "alpha_dominant": 2.6457513110645907,
+    "predicted_p": 0.36363636363636365,
+    "predicted_q": 0.48104569292083466,
+    "lambda_star": 2.692922268324133,
+    "r_star": 2.181389150241287,
+    "Splus_star": 55.412026976011354,
+    "Sminus_star": 1.6383689739932483,
+    "Dstar_over_Sext": 5.705562319436156,
+    "quadrature_error_estimate": 2.4071548531421773e-14,
+    "max_relative_constraint": 6.289396273359034e-14,
+    "lambda_star_ref_disagreement": 5.551115123125783e-15,
+    "fit_windows": [
+      {
+        "gap_range": [
+          1e-08,
+          0.0001
+        ],
+        "points": 177,
+        "fits": {
+          "temperature": {
+            "slope": 0.3636355920884089,
+            "intercept": -4.626336138703902,
+            "max_residual": 8.507401090263045e-06
+          },
+          "mass": {
+            "slope": -0.6363622674295432,
+            "intercept": 1.5637805881111735,
+            "max_residual": 1.5094393915227045e-05
+          },
+          "phi_infinity": {
+            "slope": -0.4810452659623656,
+            "intercept": 1.302461617912282,
+            "max_residual": 4.707817958582439e-06
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-10,
+          1e-06
+        ],
+        "points": 178,
+        "fits": {
+          "temperature": {
+            "slope": 0.36363635574863895,
+            "intercept": -4.62632412635135,
+            "max_residual": 8.805686135815449e-08
+          },
+          "mass": {
+            "slope": -0.6363636223686616,
+            "intercept": 1.5637592749589677,
+            "max_residual": 1.5623686877574983e-07
+          },
+          "phi_infinity": {
+            "slope": -0.48104568855593355,
+            "intercept": 1.3024549705281239,
+            "max_residual": 4.872881209649904e-08
+          }
+        }
+      },
+      {
+        "gap_range": [
+          1e-12,
+          1e-08
+        ],
+        "points": 177,
+        "fits": {
+          "temperature": {
+            "slope": 0.36363636355830686,
+            "intercept": -4.626323967510126,
+            "max_residual": 8.60687521253567e-10
+          },
+          "mass": {
+            "slope": -0.6363636362251427,
+            "intercept": 1.563758993131302,
+            "max_residual": 1.5270984476956073e-09
+          },
+          "phi_infinity": {
+            "slope": -0.4810456928776391,
+            "intercept": 1.3024548826287299,
+            "max_residual": 4.76289230277871e-10
+          }
+        }
+      }
+    ],
+    "solver_evaluations": 25693,
+    "seconds": 0.18996810913085938,
+    "at_smallest_gap": {
+      "branch": "excess",
+      "phi_infinity": 18.000000000000014,
+      "x": 1.3907386639404408e-16,
+      "gap_excess": 7.934219144078253e-15,
+      "gap_over_Sext": 8.418467975696007e-16,
+      "temperature": 3.2290859058786786e-08,
+      "mass": 18713947417.886925,
+      "scalar_charge": -24756225458.035492,
+      "DeltaHat": 3.578603906488161e-06,
+      "Splus": 55.41202697601156,
+      "M2_over_V": 0.36363636363635277,
+      "Sigma_over_M": -1.3228756555323713,
+      "Delta2_over_V": 1.3297308965730253e-32,
+      "M_T_power": 0.00145564241995715,
+      "Mgap_over_T": 4598.222660907147,
+      "Mgap_over_T_expected": 4598.222660907322,
+      "Mgap_over_T_relative": 0.9999999999999618,
+      "constraint_relative": 4.306821987786437e-14
+    },
+    "numerically_integrated_cutoff_increments": {
+      "20_to_30": 2.1757991032313778e-18,
+      "30_to_40": 2.039318783205595e-27
+    },
+    "runtime_versions": {
+      "python": "3.11.14",
+      "numpy": "2.4.2",
+      "scipy": "1.17.1",
+      "mpmath": "1.3.0"
+    },
+    "comparison_to_reference": {
+      "x": 0.0,
+      "gap_excess": 0.0,
+      "temperature": 0.0,
+      "mass": 0.0,
+      "M2_over_V": 0.0,
+      "Sigma_over_M": 0.0
+    }
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "source_snapshot": "results/data/branch/amplitude_scan.csv",
+  "packaged_reference": "data/generated/branch/amplitude_scan.csv",
+  "source_sha256": "d5475831882d30f402deb4f6df8fd76e04bd474711619b4c6a5d961049736f81",
+  "numerical_generator": "calculations/half_interval_scan.py",
+  "reference_validation": "validation/reference/standard/half_interval_scan.log",
+  "new_ODE_solves": false,
+  "numerical_points": 9,
+  "epsilon_range": [
+    0.025,
+    0.35
+  ],
+  "numerical_settings": {
+    "horizon_cutoff": 1e-06,
+    "Taylor_order": 5,
+    "relative_tolerance": 3e-14,
+    "coordinate_rminus": 0.35,
+    "coordinate_rplus": 1.0
+  },
+  "quartic_coefficient": "96/1001",
+  "curve_scope": "Leading quartic asymptote only; not an exact solution or interpolated numerical data.",
+  "dimensions_inches": [
+    3.4,
+    2.75
+  ],
+  "software": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "matplotlib": "3.11.2"
+  },
+  "pdf_sha256": "3d7b36115d4f4f3d893f7c7122819cb52e2d9db6749ce10ecbb24dda202bf46f"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Entropy products and the extremal limit that never comes: code and data",
+  "version": "1.0.0",
+  "date": "2026-11-11",
+  "license": "MIT; see LICENSE",
+  "archival_doi": null,
+  "reference_samples": {
+    "asymmetric_branches": 204,
+    "integer_return_curve": 131,
+    "endpoint_validation": 1402,
+    "cold_family": 681,
+    "equal_temperature_members": 16
+  },
+  "reference_figures": "paper_figures/ (eleven PDFs)",
+  "integrity": "MANIFEST.sha256 covers all supplied files except itself, caches and results/; scientific_code/MANIFEST.sha256 covers scientific_code/.",
+  "numerical_scope": "Fixed examples with stated refinements; refinement spreads are empirical diagnostics. The Gibbons-Maeda checks test observables, not full metric convergence."
+}

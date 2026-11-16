@@ -1,0 +1,5 @@
+{
+  "source": "Independent radial verification at fixed nu=2.99.",
+  "sha256": "8b08c45598b09c00739fb20c119fdf29128e62185d60fb032bb5b4fe88194ec6",
+  "scope": "Stored numerical result; the reusable radial implementation is calculations/half_interval_scan.py."
+}

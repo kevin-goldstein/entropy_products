@@ -1,0 +1,33 @@
+Dominant-charge endpoint audit
+==============================
+Qdressed = |Q_d| exp(alpha_d phi_infinity/2); A_h=4 S_h.
+No ODE rerun: post-processing of saved endpoint solutions.
+The fit window is 1e-12 <= g/Sext <= 1e-8.
+
+deficit
+ alpha=4.89376036208, p=0.143118382558
+ M/Qdressed -> 0.378309902802; Sigma/M -> -2.44688018104
+ Window n=129, phi=[7.400000000000006, 10.600000000000009], max relative errors 3.4578e-09, 4.0353e-09
+ TQdressed fitted gap slope -0.713763234869, prediction -0.713763234884
+ TM fitted gap slope -0.713763234671
+ Areas/Qdressed^2 fitted slopes 1.71376323484, 1.71376323471; prediction 1.71376323488
+ Final phi=18: A+/Qdressed^2=1.23178e-36, A-/Qdressed^2=1.57723e-38, TM=6.46619e+13, TQdressed=1.70923e+14
+ Both ratios remain within recommendation tolerance 2e-05 from sampled phi=4.425 onward.
+ Saved max relative mass/scalar-ratio refinement changes: 1.878e-13, 4.27e-13.
+
+excess
+ alpha=2.64575131106, p=0.363636363636
+ M/Qdressed -> 0.603022689156; Sigma/M -> -1.32287565553
+ Window n=177, phi=[10.175000000000008, 14.575000000000012], max relative errors 1.4284e-09, 2.2447e-09
+ TQdressed fitted gap slope -0.272727272748, prediction -0.272727272727
+ TM fitted gap slope -0.272727272667
+ Areas/Qdressed^2 fitted slopes 1.2727272727, 1.27272727252; prediction 1.27272727273
+ Final phi=18: A+/Qdressed^2=2.30144e-19, A-/Qdressed^2=6.80469e-21, TM=604.289, TQdressed=1002.1
+ Both ratios remain within recommendation tolerance 5e-06 from sampled phi=6.475 onward.
+ Saved max relative mass/scalar-ratio refinement changes: 2.198e-14, 3.153e-14.
+
+Interpretation: both worked branches have |alpha_d|>2, so TM and TQdressed diverge while T at fixed bare charges tends to zero.
+The observed ratios and shrinking normalized areas are consistent with extremal single-charge Gibbons-Maeda scaling.
+These records do not validate convergence of the complete geometry to a Gibbons-Maeda solution.
+The data support better asymptotic agreement than 2e-5 / 5e-6, but last-point machine precision is not a certified error bound.
+The inner area is reconstructed via the exact seed product; it is not separately integrated here.

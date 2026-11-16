@@ -1,0 +1,54 @@
+{
+  "mode": "integers",
+  "utc_started": "2026-11-04T05:58:55Z",
+  "environment": {
+    "python": "3.14.3",
+    "implementation": "CPython",
+    "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "packages": {
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "sympy": "1.14.0",
+      "mpmath": "1.4.1",
+      "matplotlib": "3.10.8"
+    }
+  },
+  "tasks": [
+    {
+      "task": "integer_returns",
+      "exit_code": 0,
+      "passed": true,
+      "timed_out": false,
+      "fail_markers": 0,
+      "seconds": 18.164,
+      "log": "integer_returns.log",
+      "output": "integer_controls/validation.json"
+    },
+    {
+      "task": "integer_validation",
+      "exit_code": 0,
+      "passed": true,
+      "timed_out": false,
+      "fail_markers": 0,
+      "seconds": 0.147,
+      "log": "integer_validation.log",
+      "output": "integer_controls/independent_unscaled_checks.json"
+    },
+    {
+      "task": "plot_integer_return",
+      "exit_code": 0,
+      "passed": true,
+      "timed_out": false,
+      "fail_markers": 0,
+      "seconds": 14.905,
+      "log": "plot_integer_return.log",
+      "output": "figure_scripts/fold_return.pdf"
+    }
+  ],
+  "plot_data_source": "supplied reference data",
+  "integer_data_source": "fresh outputs",
+  "scope": "Only listed tasks were executed. Supplied references are unchanged.",
+  "seconds": 33.218,
+  "passed": true
+}

@@ -1,0 +1,27 @@
+{
+  "task": "branches",
+  "environment": {
+    "python": "3.14.3",
+    "implementation": "CPython",
+    "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+    "packages": {
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "matplotlib": "3.10.8"
+    }
+  },
+  "branch_samples": {
+    "branch_s_-2s_n2.csv": 58,
+    "branch_s_-2s_n3.csv": 29,
+    "branch_s_-3s_n4.csv": 117
+  },
+  "asymmetric_samples": 204,
+  "validation_executed": false,
+  "input_sha256": {
+    "branch_s_-2s_n2.csv": "5053c98c326bf5583d933ad8fe41608466db18106f5f5a02cea862eca837c969",
+    "branch_s_-2s_n3.csv": "0702aab87002ef9edcbd8c05adfe9d86400501277bf9c1ea239b63408214d616",
+    "branch_s_-3s_n4.csv": "12d71624a8e193f0d1d0dd77e06ccb68d8e3b5e99aacae413662deec0eb6eef1"
+  },
+  "maximum_energy_error": 1.6420198534206065e-13,
+  "maximum_matching_residual": 5.242507816749509e-14
+}

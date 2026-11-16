@@ -1,0 +1,27 @@
+{
+  "prepared_date": "2026-11-04",
+  "runner_tasks": 64,
+  "top_level_tests": 30,
+  "scientific_runner_tests": 12,
+  "all_tests_passed": true,
+  "integer_workflow_passed": true,
+  "endpoint_regression_workflow_passed": true,
+  "integer_samples": 131,
+  "branch_maximum_absolute_differences": {
+    "epsilon": 0.0,
+    "nu": 2.930988785010413e-14,
+    "eta": 1.5807355424612979e-12,
+    "G": 7.887024366937112e-13
+  },
+  "refined_root_eta_maximum_difference": 4.796163466380676e-14,
+  "integer_endpoint_eta_difference": -9.21653642294018e-10,
+  "pdfs_byte_identical_to_supplied_references": {
+    "fold_return.pdf": true,
+    "scalar_profile.pdf": true,
+    "amplitude_example.pdf": true,
+    "families.pdf": true,
+    "product_branches.pdf": true
+  },
+  "full_scientific_suite_run": false,
+  "reference_data_modified": false
+}

@@ -1,0 +1,12 @@
+{
+  "revision": "1.0.0",
+  "source_data_regenerated": true,
+  "asymmetric_samples": 204,
+  "all_endpoint_checks_passed": true,
+  "fresh_plot_equals_distributed_pdf": false,
+  "output_pdf": "figure_scripts/figures/product_branches.pdf",
+  "output_sha256": "04eff4dc8f5ad57dde2d9eaff8ae02f53716ad515347fec1fb321d1f04464425",
+  "validation": "validation/integration/",
+  "visual_review": "Generated with coupling titles and LaTeX text.",
+  "pdf_identity_note": "LaTeX-rendered PDFs embed randomly tagged font subsets, so repeated runs are not byte-identical; compare visually or via the data and metadata."
+}

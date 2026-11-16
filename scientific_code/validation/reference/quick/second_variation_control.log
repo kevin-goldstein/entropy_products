@@ -1,0 +1,137 @@
+{
+  "status": "PASS",
+  "spherical_hessians_over_pi_B": {
+    "0": "24",
+    "1": "-20/3",
+    "2": "-12/5",
+    "3": "0",
+    "4": "16/9"
+  },
+  "finite_amplitude": [
+    {
+      "quadrature_nodes": 320,
+      "alpha": 4.893760362084311,
+      "B": 1.9998599615713462,
+      "p": 0.9999299807856731,
+      "q": -0.9999299807856731,
+      "maxwell_integrals": [
+        1.9998599615715567,
+        1.999859961571596
+      ],
+      "modes": {
+        "1": {
+          "hessian_over_pi_B": -7.061814672924036,
+          "first_variation_over_pi_B": -2.597956572092386e-13,
+          "gradient": 1.3333333333332795,
+          "electromagnetic_part": -8.395148006257315,
+          "finite_difference_steps": [
+            0.001,
+            0.0005
+          ],
+          "finite_difference_values": [
+            -7.061789880413727,
+            -7.0618084748730325
+          ]
+        },
+        "3": {
+          "hessian_over_pi_B": 0.5393188240368136,
+          "first_variation_over_pi_B": -1.1035616864774056e-13,
+          "gradient": 3.4285714285713,
+          "electromagnetic_part": -2.8892526045344864,
+          "finite_difference_steps": [
+            0.001,
+            0.0005
+          ],
+          "finite_difference_values": [
+            0.5393209896453754,
+            0.5393193660552242
+          ]
+        },
+        "4": {
+          "hessian_over_pi_B": 1.5531369731938085,
+          "first_variation_over_pi_B": 4.8543341041638564e-14,
+          "gradient": 4.4444444444442865,
+          "electromagnetic_part": -2.891307471250478,
+          "finite_difference_steps": [
+            0.001,
+            0.0005
+          ],
+          "finite_difference_values": [
+            1.5531394090828599,
+            1.553137582988029
+          ]
+        }
+      },
+      "endpoint_order": 6,
+      "cutoff": 0.0001,
+      "initial_nodes": 401,
+      "off_grid_scaled_ode_max": 4.676917741974762e-10
+    },
+    {
+      "quadrature_nodes": 320,
+      "alpha": 4.893760362084041,
+      "B": 1.9998599615713062,
+      "p": 0.9999299807856531,
+      "q": -0.9999299807856531,
+      "maxwell_integrals": [
+        1.9998599615715804,
+        1.9998599615715773
+      ],
+      "modes": {
+        "1": {
+          "hessian_over_pi_B": -7.061814672922828,
+          "first_variation_over_pi_B": -2.1093370106139986e-13,
+          "gradient": 1.3333333333332795,
+          "electromagnetic_part": -8.395148006256107,
+          "finite_difference_steps": [
+            0.001,
+            0.0005
+          ],
+          "finite_difference_values": [
+            -7.061789880413727,
+            -7.0618084748730325
+          ]
+        },
+        "3": {
+          "hessian_over_pi_B": 0.5393188240370383,
+          "first_variation_over_pi_B": -2.842170943040401e-14,
+          "gradient": 3.4285714285713,
+          "electromagnetic_part": -2.8892526045342617,
+          "finite_difference_steps": [
+            0.001,
+            0.0005
+          ],
+          "finite_difference_values": [
+            0.5393209892012862,
+            0.5393193660552242
+          ]
+        },
+        "4": {
+          "hessian_over_pi_B": 1.5531369731942046,
+          "first_variation_over_pi_B": 4.072930627123087e-16,
+          "gradient": 4.4444444444442865,
+          "electromagnetic_part": -2.891307471250082,
+          "finite_difference_steps": [
+            0.001,
+            0.0005
+          ],
+          "finite_difference_values": [
+            1.5531394086387706,
+            1.5531375812116721
+          ]
+        }
+      },
+      "endpoint_order": 8,
+      "cutoff": 0.0001,
+      "initial_nodes": 601,
+      "off_grid_scaled_ode_max": 8.023431086190413e-10
+    }
+  ],
+  "conclusion": "The fixed-charge static entropy functional has both signs in admissible scalar/Maxwell directions.",
+  "scope": "No Lorentzian dynamical stability conclusion. Finite-amplitude signs are numerical; small-amplitude saddle follows analytically by continuity from P1 and P4.",
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "sympy": "1.14.0"
+  }
+}

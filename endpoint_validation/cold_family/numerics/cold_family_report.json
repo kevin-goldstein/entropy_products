@@ -1,0 +1,408 @@
+{
+  "parameters": {
+    "nu": "2.99634741419585323265568512579",
+    "alpha": "4.89376036208436125403258766311838645493209613786434181054843",
+    "phi_plus": "0.2",
+    "phi_minus": "-0.2",
+    "eta": "0.999859966474219461219717844573",
+    "charges_squared": [
+      1,
+      1
+    ],
+    "Sext": 6.283185307179586,
+    "seed_B": 1.74267410023332
+  },
+  "configuration": {
+    "rtol": 3e-14,
+    "atol": 1e-15,
+    "maxstep": 0.025,
+    "start": "0.0001",
+    "order": 12,
+    "scalar_cutoff": 50
+  },
+  "temperature_maximum": {
+    "end": "temperature_maximum",
+    "temperature": 0.013217923028129283,
+    "B_outer": 4.783370951881823,
+    "B_inner": 0.41808590253381156,
+    "Splus": 71.88164319249462,
+    "Sminus": 0.5491372699514129,
+    "mass": 3.8005041074153887,
+    "scalar_charge": -4.482784075900235,
+    "phi_infinity": 0.701019652897118,
+    "DeltaHat": 1.9002520537076943,
+    "entropy_gap": 71.3325059225432,
+    "gap_over_Sext": 11.352920920704651,
+    "eta": 0.9998599664742195,
+    "eta_arithmetic_error": 0.0,
+    "K_outer": 0.017509913972557405,
+    "K_inner": 184337.86150219737,
+    "scalar_ricci_E1": 0.008270723865399069,
+    "asymptotic_constraint_scaled": -1.0742481032884757e-14,
+    "M2_over_V": 0.467011304033818,
+    "Sigma_over_M": -1.1795235445617884,
+    "u": -0.6911099513270874,
+    "evaluation": "direct_exterior"
+  },
+  "mass_minimum": {
+    "end": "mass_minimum",
+    "temperature": 0.012629170464447989,
+    "B_outer": 5.460295641426643,
+    "B_inner": 0.3662548867132429,
+    "Splus": 93.66604615782448,
+    "Sminus": 0.42142153877016886,
+    "mass": 3.40974630341207,
+    "scalar_charge": -2.365848927316038,
+    "phi_infinity": 0.499778120224045,
+    "DeltaHat": 2.365848927316038,
+    "entropy_gap": 93.2446246190543,
+    "gap_over_Sext": 14.84034292487073,
+    "eta": 0.9998599664742195,
+    "eta_arithmetic_error": 0.0,
+    "K_outer": 0.010982813149616492,
+    "K_inner": 540146.4789691059,
+    "scalar_ricci_E1": 0.0031424150121821836,
+    "asymptotic_constraint_scaled": -8.508636153367662e-16,
+    "M2_over_V": 0.9999999999999974,
+    "Sigma_over_M": -0.6938489602433403,
+    "u": -1.2047126772175771,
+    "evaluation": "direct_exterior"
+  },
+  "runaway_endpoint": {
+    "lambda_star": 5.819513669603041,
+    "B_outer": 4.20396917580248,
+    "B_inner": 0.4757075701416824,
+    "Splus": 55.52248798484653,
+    "Sminus": 0.7109351676229133,
+    "gap": 54.811552817223614,
+    "gap_over_Sext": 8.72352956940364,
+    "K_outer": 0.027106004785246142,
+    "K_inner": 64280.4520184118,
+    "predicted_power_temperature": 0.14311838255785278,
+    "predicted_power_mass_vs_temperature": -5.987222620377014
+  },
+  "coverage": {
+    "min_temperature_both_ends": 1e-06,
+    "sweep_points": 681,
+    "equal_temperature_pairs": 8,
+    "endpoint_members": [
+      {
+        "end": "large_area",
+        "temperature": 9.999999999999976e-07,
+        "B_outer": 79577.47150778488,
+        "B_inner": 2.5130981465977936e-05,
+        "Splus": 19894367867.40552,
+        "Sminus": 1.9841238266745605e-09,
+        "mass": 39788.73577297392,
+        "scalar_charge": -7.027097157976041e-05,
+        "phi_infinity": 0.20000000088305106,
+        "DeltaHat": 39788.73573481095,
+        "entropy_gap": 19894367867.40552,
+        "gap_over_Sext": 3166286985.786157,
+        "eta": 0.9998599664742195,
+        "eta_arithmetic_error": 0.0,
+        "K_outer": 2.992407279434665e-19,
+        "K_inner": 1.1593621119268876e+39,
+        "scalar_ricci_E1": 2.4627558929837074e-28,
+        "asymptotic_constraint_scaled": 0.0,
+        "M2_over_V": 521300241.0780824,
+        "Sigma_over_M": -1.7661021446047357e-09,
+        "u": -20.84763807818649,
+        "evaluation": "horizon_series"
+      },
+      {
+        "end": "runaway",
+        "temperature": 9.99999999999999e-07,
+        "B_outer": 4.203969175802493,
+        "B_inner": 0.4757075701416809,
+        "Splus": 55.522487984846876,
+        "Sminus": 0.7109351676229089,
+        "mass": 2.0919281654104782e+25,
+        "scalar_charge": -5.118697568106932e+25,
+        "phi_infinity": 24.22462512162448,
+        "DeltaHat": 0.00011104497596969363,
+        "entropy_gap": 54.81155281722397,
+        "gap_over_Sext": 8.723529569403697,
+        "eta": 0.9998599664742195,
+        "eta_arithmetic_error": 0.0,
+        "K_outer": 0.02710600478524585,
+        "K_inner": 64280.452018413445,
+        "scalar_ricci_E1": 4059441.3268221393,
+        "asymptotic_constraint_scaled": 9.346302314349138e-15,
+        "M2_over_V": 0.14311838255785042,
+        "Sigma_over_M": -2.4468801810422307,
+        "u": 3.179079351056136,
+        "evaluation": "direct_exterior"
+      }
+    ]
+  },
+  "validation": [
+    {
+      "config": {
+        "rtol": 2e-12,
+        "atol": 1e-15,
+        "maxstep": 0.1,
+        "start": "0.0001",
+        "order": 12,
+        "scalar_cutoff": 50
+      },
+      "max_relative_difference": {
+        "B_outer": 2.0872192862952943e-14,
+        "B_inner": 2.0872192862952943e-14,
+        "mass": 5.81534820298657e-13,
+        "scalar_charge": 1.3548051569500785e-12,
+        "phi_infinity": 1.580957587066223e-13,
+        "DeltaHat": 4.263256414560601e-14,
+        "K_outer": 6.961098364399732e-14,
+        "K_inner": 1.709743457922741e-13,
+        "scalar_ricci_E1": 1.6919798895287386e-13
+      },
+      "Tmax_relative": -2.220446049250313e-14,
+      "Mmin_relative": 1.6653345369377348e-14,
+      "Dstar_relative": 4.241051954068098e-14
+    },
+    {
+      "config": {
+        "rtol": 3e-14,
+        "atol": 1e-15,
+        "maxstep": 0.025,
+        "start": "0.00001",
+        "order": 14,
+        "scalar_cutoff": 50
+      },
+      "max_relative_difference": {
+        "B_outer": 3.6970426720017713e-13,
+        "B_inner": 3.695932448977146e-13,
+        "mass": 3.6970426720017713e-13,
+        "scalar_charge": 3.2396307858562068e-12,
+        "phi_infinity": 4.6629367034256575e-15,
+        "DeltaHat": 3.6970426720017713e-13,
+        "K_outer": 1.4785950241957835e-12,
+        "K_inner": 2.956968003786642e-12,
+        "scalar_ricci_E1": 2.2182256032010628e-12
+      },
+      "Tmax_relative": 1.1102230246251565e-15,
+      "Mmin_relative": -2.3314683517128287e-15,
+      "Dstar_relative": -8.881784197001252e-16
+    }
+  ],
+  "cold_end_fits": [
+    {
+      "end": "large_area",
+      "temperature_range": [
+        1e-06,
+        0.0001
+      ],
+      "samples": 119,
+      "fits": {
+        "mass": {
+          "slope": -0.9999999999964927,
+          "intercept": -3.224171427485788,
+          "max_residual": 4.098765771232138e-11
+        },
+        "Splus": {
+          "slope": -2.0000010645085213,
+          "intercept": -3.9173319185467697,
+          "max_residual": 5.843750464862296e-06
+        },
+        "Sminus": {
+          "slope": 2.000001064508522,
+          "intercept": 7.59294600803408,
+          "max_residual": 5.843750463085939e-06
+        },
+        "phi_infinity": {
+          "slope": 9.800640078700474e-07,
+          "intercept": 0.20001225457543612,
+          "max_residual": 5.3802036532324404e-06
+        },
+        "DeltaHat": {
+          "slope": -1.0000010645085204,
+          "intercept": -3.2241847379868207,
+          "max_residual": 5.843750460421404e-06
+        },
+        "K_outer": {
+          "slope": 4.0000010645144775,
+          "intercept": 12.609016948196519,
+          "max_residual": 5.843820030548841e-06
+        },
+        "K_inner": {
+          "slope": -8.000004535003798,
+          "intercept": -20.575452587524726,
+          "max_residual": 2.489545099138013e-05
+        },
+        "scalar_ricci_E1": {
+          "slope": 6.000004258034082,
+          "intercept": 19.322014986543852,
+          "max_residual": 2.3375001831027475e-05
+        }
+      }
+    },
+    {
+      "end": "large_area",
+      "temperature_range": [
+        1e-06,
+        1e-05
+      ],
+      "samples": 60,
+      "fits": {
+        "mass": {
+          "slope": -1.000000000000001,
+          "intercept": -3.2241714275292415,
+          "max_residual": 1.2434497875801753e-14
+        },
+        "Splus": {
+          "slope": -2.0000000316679274,
+          "intercept": -3.917319030111729,
+          "max_residual": 3.7407318131954526e-08
+        },
+        "Sminus": {
+          "slope": 2.000000031667926,
+          "intercept": 7.592933119599016,
+          "max_residual": 3.740731457924085e-08
+        },
+        "phi_infinity": {
+          "slope": 2.9155690971992115e-08,
+          "intercept": 0.20000038854325078,
+          "max_residual": 3.443977200645598e-08
+        },
+        "DeltaHat": {
+          "slope": -1.0000000316679243,
+          "intercept": -3.224171849551753,
+          "max_residual": 3.740731280288401e-08
+        },
+        "K_outer": {
+          "slope": 4.000000031667933,
+          "intercept": 12.609004059687782,
+          "max_residual": 3.7407318131954526e-08
+        },
+        "K_inner": {
+          "slope": -8.000000134911286,
+          "intercept": -20.575397680400638,
+          "max_residual": 1.5936215902456752e-07
+        },
+        "scalar_ricci_E1": {
+          "slope": 6.000000126671706,
+          "intercept": 19.321963432803667,
+          "max_residual": 1.496292583169634e-07
+        }
+      }
+    },
+    {
+      "end": "runaway",
+      "temperature_range": [
+        1e-06,
+        0.0001
+      ],
+      "samples": 69,
+      "fits": {
+        "mass": {
+          "slope": -5.9872226203770875,
+          "intercept": -24.41382379199555,
+          "max_residual": 2.7000623958883807e-13
+        },
+        "Splus": {
+          "slope": 1.8807825568494045e-16,
+          "intercept": 4.016788127601688,
+          "max_residual": 1.7763568394002505e-15
+        },
+        "Sminus": {
+          "slope": -1.4105869176370532e-17,
+          "intercept": -0.3411740381143868,
+          "max_residual": 1.6653345369377348e-16
+        },
+        "phi_infinity": {
+          "slope": -2.4468801810422107,
+          "intercept": -9.580273853637603,
+          "max_residual": 1.1368683772161603e-13
+        },
+        "DeltaHat": {
+          "slope": 0.9999999999999996,
+          "intercept": 4.709935308161632,
+          "max_residual": 5.329070518200751e-15
+        },
+        "K_outer": {
+          "slope": -9.403912784247022e-17,
+          "intercept": -3.607999996850076,
+          "max_residual": 1.7763568394002505e-15
+        },
+        "K_inner": {
+          "slope": 1.5046260454795236e-16,
+          "intercept": 11.071010851849332,
+          "max_residual": 5.329070518200751e-15
+        },
+        "scalar_ricci_E1": {
+          "slope": -1.9999999999999998,
+          "intercept": -12.414465198049964,
+          "max_residual": 3.552713678800501e-15
+        }
+      }
+    },
+    {
+      "end": "runaway",
+      "temperature_range": [
+        1e-06,
+        1e-05
+      ],
+      "samples": 29,
+      "fits": {
+        "mass": {
+          "slope": -5.987222620376892,
+          "intercept": -24.41382379199308,
+          "max_residual": 1.2789769243681803e-13
+        },
+        "Splus": {
+          "slope": 1.0415625422611022e-16,
+          "intercept": 4.016788127601687,
+          "max_residual": 2.6645352591003757e-15
+        },
+        "Sminus": {
+          "slope": -2.7666505028810527e-17,
+          "intercept": -0.341174038114387,
+          "max_residual": 1.1102230246251565e-16
+        },
+        "phi_infinity": {
+          "slope": -2.4468801810421366,
+          "intercept": -9.58027385363667,
+          "max_residual": 4.263256414560601e-14
+        },
+        "DeltaHat": {
+          "slope": 0.9999999999999986,
+          "intercept": 4.709935308161619,
+          "max_residual": 5.329070518200751e-15
+        },
+        "K_outer": {
+          "slope": -5.207812711305511e-17,
+          "intercept": -3.6079999968500753,
+          "max_residual": 2.220446049250313e-15
+        },
+        "K_inner": {
+          "slope": 2.6039063556527555e-16,
+          "intercept": 11.071010851849334,
+          "max_residual": 5.329070518200751e-15
+        },
+        "scalar_ricci_E1": {
+          "slope": -1.9999999999999982,
+          "intercept": -12.414465198049948,
+          "max_residual": 7.105427357601002e-15
+        }
+      }
+    }
+  ],
+  "max_scaled_asymptotic_constraint": 2.6856722303147683e-14,
+  "max_eta_arithmetic_error": 2.220446049250313e-16,
+  "interpretation_notes": [
+    "Inner regularity is inherited from the independently matched regular seed by the exact orbit map.",
+    "Sminus=C/S_outer; eta_arithmetic_error checks floating-point arithmetic, not an independent integration of the inner horizon.",
+    "Near-horizon series evaluates the large-area end; no extrapolation of the exterior interpolant is used.",
+    "The two cold ends vary the asymptotic scalar, so this is not a fixed-modulus thermodynamic ensemble.",
+    "K_outer, K_inner, and scalar_ricci_E1 are evaluated from the exact analytic horizon identities using numerical orbit data; they are not independent metric-derivative curvature integrations.",
+    "At the coldest runaway samples, Splus, Sminus and D have reached their limiting values to double precision. Subtraction cannot resolve D-Dstar or Splus-Splus_star there; use direct endpoint quadrature from the prior scaling verification when these tiny differences are required."
+  ],
+  "runtime": {
+    "python": "3.11.14",
+    "numpy": "2.4.2",
+    "scipy": "1.17.1",
+    "mpmath": "1.3.0",
+    "seconds": 0.4102780818939209
+  }
+}

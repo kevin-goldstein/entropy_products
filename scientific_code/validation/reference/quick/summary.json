@@ -1,0 +1,234 @@
+{
+  "mode": "quick",
+  "utc_started": "2026-11-11T12:09:32Z",
+  "environment": {
+    "python": "3.13.18",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "packages": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "sympy": "1.14.0",
+      "mpmath": "1.3.0",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "tasks": [
+    {
+      "task": "quartic",
+      "script": "calculations/quartic.py",
+      "exit_code": 0,
+      "seconds": 0.054,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "quartic.log"
+    },
+    {
+      "task": "tuned_branch_bvp",
+      "script": "scripts/tuned_branch_bvp.py",
+      "exit_code": 0,
+      "seconds": 4.888,
+      "pass_markers": 143,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "tuned_branch_bvp.log"
+    },
+    {
+      "task": "test_tuned_branch_bvp",
+      "script": "scripts/test_tuned_branch_bvp.py",
+      "exit_code": 0,
+      "seconds": 1.703,
+      "pass_markers": 52,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "test_tuned_branch_bvp.log"
+    },
+    {
+      "task": "half_interval_scan",
+      "script": "calculations/half_interval_scan.py",
+      "exit_code": 0,
+      "seconds": 2.111,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "half_interval_scan.log"
+    },
+    {
+      "task": "orbit_scan",
+      "script": "calculations/orbit_scan.py",
+      "exit_code": 0,
+      "seconds": 0.565,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "orbit_scan.log"
+    },
+    {
+      "task": "validate_core",
+      "script": "calculations/validate_core.py",
+      "exit_code": 0,
+      "seconds": 0.544,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "validate_core.log"
+    },
+    {
+      "task": "plot_orbit",
+      "script": "calculations/plot_orbit.py",
+      "exit_code": 0,
+      "seconds": 2.517,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "plot_orbit.log"
+    },
+    {
+      "task": "c3_exact",
+      "script": "scripts/c3_exact.py",
+      "exit_code": 0,
+      "seconds": 4.836,
+      "pass_markers": 42,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "c3_exact.log"
+    },
+    {
+      "task": "check_static_virial",
+      "script": "controls/check_static_virial.py",
+      "exit_code": 0,
+      "seconds": 4.287,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "check_static_virial.log"
+    },
+    {
+      "task": "second_variation_control",
+      "script": "controls/second_variation_control.py",
+      "exit_code": 0,
+      "seconds": 1.557,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "second_variation_control.log"
+    },
+    {
+      "task": "coupling_series_control",
+      "script": "controls/coupling_series_control.py",
+      "exit_code": 0,
+      "seconds": 0.703,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "coupling_series_control.log"
+    },
+    {
+      "task": "toda_b2_control",
+      "script": "controls/toda_b2_control.py",
+      "exit_code": 0,
+      "seconds": 7.615,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "toda_b2_control.log"
+    },
+    {
+      "task": "general_translation_check",
+      "script": "controls/general_translation_check.py",
+      "exit_code": 0,
+      "seconds": 1.447,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "general_translation_check.log"
+    },
+    {
+      "task": "branch_trace",
+      "script": "calculations/branch_trace.py",
+      "exit_code": 0,
+      "seconds": 73.893,
+      "pass_markers": 5,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "branch_trace.log"
+    },
+    {
+      "task": "fixed_coupling_control",
+      "script": "controls/fixed_coupling_control.py",
+      "exit_code": 0,
+      "seconds": 27.521,
+      "pass_markers": 18,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "fixed_coupling_control.log"
+    },
+    {
+      "task": "plot_branches",
+      "script": "calculations/plot_branches.py",
+      "exit_code": 0,
+      "seconds": 0.859,
+      "pass_markers": 1,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "plot_branches.log"
+    },
+    {
+      "task": "plot_deficit",
+      "script": "calculations/plot_deficit.py",
+      "exit_code": 0,
+      "seconds": 0.92,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "plot_deficit.log"
+    },
+    {
+      "task": "plot_families",
+      "script": "calculations/plot_families.py",
+      "exit_code": 0,
+      "seconds": 0.989,
+      "pass_markers": 0,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "plot_families.log"
+    },
+    {
+      "task": "numerical_regime",
+      "script": "calculations/numerical_regime.py",
+      "exit_code": 0,
+      "seconds": 0.047,
+      "pass_markers": 1,
+      "fail_markers": 0,
+      "timed_out": false,
+      "passed": true,
+      "log": "numerical_regime.log"
+    }
+  ],
+  "scope": "Only listed tasks were executed; no claim is made for omitted tasks.",
+  "total_seconds": 137.069,
+  "tasks_passed": 19,
+  "tasks_failed": 0,
+  "pass_markers": 262,
+  "fail_markers": 0
+}

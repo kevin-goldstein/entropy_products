@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite this software and the associated paper when using these calculations."
+type: software
+title: "Entropy products and the extremal limit that never comes: scientific code and data"
+authors:
+  - family-names: Goldstein
+    given-names: Kevin
+  - family-names: Jejjala
+    given-names: Vishnu
+  - family-names: Nampuri
+    given-names: Suresh
+version: "1.0.0"
+date-released: "2026-11-11"
+license: MIT
+abstract: >-
+  Numerical and symbolic calculations of entropy products of Einstein-Maxwell-dilaton
+  black holes with two regular horizons: tuned regular branches with products above
+  or below the square of the extremal entropy, their large-|epsilon| endpoints and
+  folds, returns through integer coupling indices, exterior families and their
+  Gibbons-Maeda endpoints, and the interior motion in the (U, phi) plane, together
+  with the figure scripts and reference data for the paper.
+keywords:
+  - black holes
+  - entropy
+  - numerical relativity
+  - symbolic computation

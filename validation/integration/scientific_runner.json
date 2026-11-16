@@ -1,0 +1,41 @@
+{
+  "mode": "selected",
+  "utc_started": "2026-11-03T19:33:46Z",
+  "environment": {
+    "python": "3.14.3",
+    "implementation": "CPython",
+    "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "packages": {
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "sympy": "1.14.0",
+      "mpmath": "1.4.1",
+      "matplotlib": "3.10.8"
+    }
+  },
+  "tasks": [
+    {
+      "task": "quartic",
+      "exit_code": 0,
+      "passed": true,
+      "timed_out": false,
+      "fail_markers": 0,
+      "seconds": 0.165,
+      "log": "quartic.log"
+    },
+    {
+      "task": "half_interval_scan",
+      "exit_code": 0,
+      "passed": true,
+      "timed_out": false,
+      "fail_markers": 0,
+      "seconds": 2.132,
+      "log": "half_interval_scan.log"
+    }
+  ],
+  "plot_data_source": "supplied reference data",
+  "scope": "Only listed tasks were executed. Supplied references are unchanged.",
+  "seconds": 2.298,
+  "passed": true
+}

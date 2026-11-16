@@ -1,0 +1,46 @@
+  [PASS] balancing map fixes inner endpoint  (simplifies to 0)
+  [PASS] balancing map fixes outer endpoint  (simplifies to 0)
+  [PASS] balancing map radial Jacobian  (simplifies to 0)
+  [PASS] balancing map preserves scalar flux  (simplifies to 0)
+  [PASS] balancing map preserves scalar equation with arbitrary potential derivative  (simplifies to 0)
+  [PASS] balancing map transforms b second derivative  (simplifies to 0)
+  [PASS] balancing map preserves radius equation  (simplifies to 0)
+  [PASS] balancing map preserves Hamiltonian constraint  (simplifies to 0)
+  [PASS] balancing map preserves potential integration measure  (simplifies to 0)
+  [PASS] negative control: coordinate reparametrization without radius weight fails
+  [PASS] source BVP independent ODE residual, N=6  (|value| = 4.68e-10, tolerance 1e-08)
+  [PASS] source BVP independent constraint, N=6  (|value| = 5.21e-13, tolerance 1e-09)
+  [PASS] balanced endpoint area radii, N=6  (|value| = 2.22e-16, tolerance 2e-13)
+  [PASS] balanced constraint including both poles, N=6  (|value| = 8.71e-12, tolerance 2e-09)
+  [PASS] endpoint scalars preserved, N=6  (|value| = 0.00e+00, tolerance 2e-13)
+  [PASS] positive smooth interior warp factor, N=6
+  [PASS] concavity lower bound on b, N=6
+  [PASS] nonconstant scalar remains, N=6  (|value| = 4.00e-01, must exceed 4e-01)
+  [PASS] potential integrals equal exact D/2, N=6  (|value| = 3.36e-14, tolerance 3e-10)
+  [PASS] potential integrals invariant under balancing, N=6  (|value| = 1.11e-16, tolerance 3e-10)
+  [PASS] continued charges agree with exact formula, N=6  (|value| = 1.04e-13, tolerance 1e-09)
+  [PASS] wrong unbalanced surface gravity denominator is detected, N=6  (|value| = 7.99e-01, must exceed 1e-01)
+  [PASS] entropy duality using independently integrated charges, N=6  (difference 1.18e-12, tolerance 8e-09)
+  [PASS] warped entropy exceeds spherical entropy at the same charges, N=6
+  [PASS] meridian is longer than equal-area round sphere, N=6
+  [PASS] source BVP independent ODE residual, N=8  (|value| = 8.02e-10, tolerance 1e-08)
+  [PASS] source BVP independent constraint, N=8  (|value| = 6.62e-13, tolerance 1e-09)
+  [PASS] balanced endpoint area radii, N=8  (|value| = 2.22e-16, tolerance 2e-13)
+  [PASS] balanced constraint including both poles, N=8  (|value| = 6.26e-13, tolerance 2e-09)
+  [PASS] endpoint scalars preserved, N=8  (|value| = 8.33e-17, tolerance 2e-13)
+  [PASS] positive smooth interior warp factor, N=8
+  [PASS] concavity lower bound on b, N=8
+  [PASS] nonconstant scalar remains, N=8  (|value| = 4.00e-01, must exceed 4e-01)
+  [PASS] potential integrals equal exact D/2, N=8  (|value| = 3.78e-14, tolerance 3e-10)
+  [PASS] potential integrals invariant under balancing, N=8  (|value| = 3.33e-16, tolerance 3e-10)
+  [PASS] continued charges agree with exact formula, N=8  (|value| = 1.16e-13, tolerance 1e-09)
+  [PASS] wrong unbalanced surface gravity denominator is detected, N=8  (|value| = 7.99e-01, must exceed 1e-01)
+  [PASS] entropy duality using independently integrated charges, N=8  (difference 1.45e-12, tolerance 8e-09)
+  [PASS] warped entropy exceeds spherical entropy at the same charges, N=8
+  [PASS] meridian is longer than equal-area round sphere, N=8
+  [PASS] reject outside interval
+  [PASS] reject NaN radius
+  [PASS] reject negative inner radius
+  [PASS] reject failed solver
+  [PASS] continued observables stable under independent endpoint orders  (|value| = 1.25e-13, tolerance 2e-08)
+checks: 45 passed, 0 failed

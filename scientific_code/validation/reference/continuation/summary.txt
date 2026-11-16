@@ -1,0 +1,5 @@
+task                                status      seconds   PASS   FAIL
+klr_continuation                    PASS         6.812    106      0
+continued_bvp                       PASS         1.826     45      0
+2 tasks passed, 0 failed; 8.640 seconds.
+PASS-marker totals exclude uncounted assertions and are not a count of independent methods.

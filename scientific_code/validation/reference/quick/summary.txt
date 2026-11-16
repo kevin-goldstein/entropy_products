@@ -1,0 +1,22 @@
+task                                status      seconds   PASS   FAIL
+quartic                             PASS         0.054      0      0
+tuned_branch_bvp                    PASS         4.888    143      0
+test_tuned_branch_bvp               PASS         1.703     52      0
+half_interval_scan                  PASS         2.111      0      0
+orbit_scan                          PASS         0.565      0      0
+validate_core                       PASS         0.544      0      0
+plot_orbit                          PASS         2.517      0      0
+c3_exact                            PASS         4.836     42      0
+check_static_virial                 PASS         4.287      0      0
+second_variation_control            PASS         1.557      0      0
+coupling_series_control             PASS         0.703      0      0
+toda_b2_control                     PASS         7.615      0      0
+general_translation_check           PASS         1.447      0      0
+branch_trace                        PASS        73.893      5      0
+fixed_coupling_control              PASS        27.521     18      0
+plot_branches                       PASS         0.859      1      0
+plot_deficit                        PASS         0.920      0      0
+plot_families                       PASS         0.989      0      0
+numerical_regime                    PASS         0.047      1      0
+19 tasks passed, 0 failed; 137.069 seconds.
+PASS-marker totals exclude uncounted assertions and are not a count of independent methods.

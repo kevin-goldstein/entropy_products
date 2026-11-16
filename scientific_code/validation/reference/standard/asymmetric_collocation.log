@@ -1,0 +1,33 @@
+{
+  "order": 6,
+  "cutoff": 0.0001,
+  "tolerance": 1e-08,
+  "phi_plus": 0.4427936622764155,
+  "phi_minus": 0.44279366227625183,
+  "b_minus": 0.5812160855351036,
+  "eta": 1.0220531880176194,
+  "inner_constraint": 5.8832938520936295e-12,
+  "max_scaled_collocation_residual": 6.010636433018135e-12,
+  "max_b2H": 1.7189640395331787e-11,
+  "minimum_b": 0.5828562719259566,
+  "nodes": 2,
+  "mesh_nodes": 4501,
+  "seed": "Analytic RN radius and degree-two Legendre scalar; no shooting profiles used"
+}
+{
+  "order": 8,
+  "cutoff": 3e-05,
+  "tolerance": 1e-09,
+  "phi_plus": 0.4427936622764459,
+  "phi_minus": 0.44279366227631756,
+  "b_minus": 0.5812160855351001,
+  "eta": 1.0220531880176067,
+  "inner_constraint": 7.776890242894297e-12,
+  "max_scaled_collocation_residual": 5.905942401795983e-12,
+  "max_b2H": 1.7346836689591014e-11,
+  "minimum_b": 0.5817090049419605,
+  "nodes": 2,
+  "mesh_nodes": 4501,
+  "seed": "Analytic RN radius and degree-two Legendre scalar; no shooting profiles used"
+}
+[PASS] Independent collocation confirms a two-node entropy excess

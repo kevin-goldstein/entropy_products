@@ -1,0 +1,31 @@
+test_invalid_parameters_fail (test_endpoint_controls.EndpointBenchmarks.test_invalid_parameters_fail) ... ok
+test_reflections_agree_with_two_node_closed_forms (test_endpoint_controls.EndpointBenchmarks.test_reflections_agree_with_two_node_closed_forms) ... ok
+test_symmetric_product_and_folding_branch_endpoint (test_endpoint_controls.EndpointBenchmarks.test_symmetric_product_and_folding_branch_endpoint) ... ok
+test_toda_limits (test_endpoint_controls.EndpointBenchmarks.test_toda_limits) ... ok
+test_fresh_output_and_reference_integrity (test_endpoint_controls.OutputAndFailureChecks.test_fresh_output_and_reference_integrity) ... ok
+test_large_matching_error_is_not_accepted (test_endpoint_controls.OutputAndFailureChecks.test_large_matching_error_is_not_accepted) ... ok
+test_optimized_environment_rejected (test_endpoint_controls.OutputAndFailureChecks.test_optimized_environment_rejected) ... ok
+test_source_tree_output_rejected (test_endpoint_controls.OutputAndFailureChecks.test_source_tree_output_rejected) ... ok
+test_endpoints_mode_includes_producers_before_plot (test_integration_runner.IntegrationRunnerTests.test_endpoints_mode_includes_producers_before_plot) ... ok
+test_failure_stops_following_tasks_and_records_failure (test_integration_runner.IntegrationRunnerTests.test_failure_stops_following_tasks_and_records_failure) ... endpoint_branches
+  FAIL
+ok
+test_formulas_are_saved_beneath_custom_output (test_integration_runner.IntegrationRunnerTests.test_formulas_are_saved_beneath_custom_output) ... endpoint_formulas
+  PASS
+ok
+test_full_listing_without_site_packages_from_another_directory (test_integration_runner.IntegrationRunnerTests.test_full_listing_without_site_packages_from_another_directory) ... ok
+test_incomplete_explicit_plot_data_fails_without_running_plotter (test_integration_runner.IntegrationRunnerTests.test_incomplete_explicit_plot_data_fails_without_running_plotter) ... plot_product_branches
+  FAIL
+ok
+test_missing_fresh_validation_is_an_error_before_plot (test_integration_runner.IntegrationRunnerTests.test_missing_fresh_validation_is_an_error_before_plot) ... ok
+test_reference_trees_cannot_be_output_directories (test_integration_runner.IntegrationRunnerTests.test_reference_trees_cannot_be_output_directories) ... ok
+test_scientific_command_uses_scientific_runner_and_custom_outputs (test_integration_runner.IntegrationRunnerTests.test_scientific_command_uses_scientific_runner_and_custom_outputs) ... ok
+test_scientific_timeout_is_forwarded_to_the_child_owner (test_integration_runner.IntegrationRunnerTests.test_scientific_timeout_is_forwarded_to_the_child_owner) ... ok
+test_timeout_is_recorded_as_failure (test_integration_runner.IntegrationRunnerTests.test_timeout_is_recorded_as_failure) ... endpoint_formulas
+  FAIL
+ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.128s
+
+OK

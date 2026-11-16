@@ -1,0 +1,262 @@
+Reproducing the Letter and Supplemental Material
+
+Paper: "Entropy Products and the Extremal Limit That Never Comes" (code and data only).
+Version 1.0.0. MIT License; see LICENSE. MANIFEST.sha256 covers the whole
+repository; scientific_code/MANIFEST.sha256 covers scientific_code/.
+
+SETUP AND INTEGRITY
+
+The reference environment is Python 3.14.3 with the versions pinned in
+requirements.txt. Validation logs are in validation/ and scientific_code/validation/.
+Run from the repository root:
+  python3.14 -m venv .venv
+  .venv/bin/python -m pip install -r requirements.txt
+  .venv/bin/python scientific_code/manifest.py --root .
+  .venv/bin/python scientific_code/manifest.py
+On Windows use .venv\Scripts\python.exe. Checksum verification requires only
+Python 3.11+ and the standard library. Run calculations without -O/PYTHONOPTIMIZE.
+
+ENDPOINT VALIDATION (run_updates.py)
+
+List modes without running calculations:
+  .venv/bin/python run_updates.py --list
+Quick mode (redraw and postprocess saved numerical solutions):
+  .venv/bin/python run_updates.py
+Full mode (rerun the numerical calculations):
+  .venv/bin/python run_updates.py full --output-dir results/updates-full
+
+Both modes first copy endpoint_validation/ into a fresh workspace and then run:
+  1. deficit/excess endpoint validation;
+  2. continuation of the fixed-product cold family;
+  3. the Gibbons-Maeda observable audit.
+Quick mode redraws saved endpoint and cold-family data and recomputes the GM
+postprocessing; it performs no ODE rerun. Full mode repeats the independently
+matched interiors, DOP853 full-interior checks, exterior integrations, endpoint
+quadratures, and documented refinements before the observable audit.
+The cold-family script uses its stated fixed high-precision seed.
+
+Default fresh output: results/updates/.
+  figures/endpoint_scaling.pdf       Supplement Figure S7
+  figures/temperature_scales.pdf     Supplement Figure S8
+  figures/cold_family.pdf            Supplement Figure S9
+  endpoint_validation/              copied inputs and fresh numerical outputs
+  run_report.json                   hashes, environment, phases, and timings
+  logs/                             phase output
+Choose a new --output-dir for repeat runs: nonempty destinations are refused.
+The supplied endpoint_validation/ tree is checked for changes. The convenience
+matched_branches.csv in the copied tree is regenerated from the matching JSON.
+Running the lower-level scripts inside the supplied reference tree overwrites
+its reference data; the wrapper runs them in an isolated copy.
+
+The supplied endpoint data contain 1,402 samples across deficit/excess branches;
+the cold-family data contain 681 orbit samples and sixteen members at eight
+prescribed temperatures. The GM audit tests mass/scalar ratios, normalized
+areas, and temperature powers. Its fit-window table is Supplement Table S4.
+It postprocesses numerical solutions without inserting the predicted exponents
+into the data. Inner entropy uses the matched seed product, and refinement
+spreads are empirical diagnostics. Convergence of the full scaled metric is
+established analytically in the supplement, not by these ratio tests alone.
+
+Exact-rational checks of endpoint algebra at the stated test parameters:
+  .venv/bin/python endpoint_validation/analytic/check_endpoint_algebra.py
+This uses only the standard library. The adjacent notes give the reductions.
+These substitutions do not by themselves prove global matching or convergence.
+
+FIGURE MAP
+
+Letter Figure 1: product_branches.pdf, from figure_scripts/plot_product_branches.py.
+Supplement S1: deficit.pdf, from figure_scripts/plot_deficit.py.
+Supplement S2: scalar_profile.pdf, from figure_scripts/plot_supplement_figures.py.
+Supplement S3: uphi_tuning.pdf, from uphi_figures/plot_uphi_figures.py.
+Supplement S4: uphi_reflections.pdf, from uphi_figures/plot_uphi_figures.py.
+Supplement S5: fold_return.pdf, from figure_scripts/plot_integer_return.py.
+Supplement S6: amplitude_example.pdf, from figure_scripts/plot_supplement_figures.py.
+Supplement S7: endpoint_scaling.pdf, from run_updates.py.
+Supplement S8: temperature_scales.pdf, from run_updates.py.
+Supplement S9: cold_family.pdf, from run_updates.py.
+Supplement S10: families.pdf, from figure_scripts/plot_supplement_figures.py.
+
+All eleven reference PDFs are in paper_figures/. PDF byte identity is not
+expected across environments with different fonts or metadata.
+
+COMBINED RUNNER (run.py)
+
+List all 38 tasks:
+  .venv/bin/python run.py --mode full --list
+Reproduce the endpoint calculations, branch data, checks, and Figure 1:
+  .venv/bin/python run.py --mode endpoints
+Reproduce the integer returns, independent integration, and Supplement Figure S5:
+  .venv/bin/python run.py --mode integers
+Run selected scientific calculations:
+  .venv/bin/python run.py --only quartic half_interval_scan
+
+The combined runner defaults to results/, with scientific/, endpoint_controls/,
+integer_controls/, figure_scripts/ and validation/ subdirectories. --output-dir PATH moves the entire
+fresh run. scientific_code/run.py can also be run directly; it writes beneath
+scientific_code/results/.
+
+LETTER FIGURE 1
+
+From the supplied reference data:
+  .venv/bin/python figure_scripts/plot_product_branches.py
+Output: results/figure_scripts/product_branches.pdf.
+
+From freshly regenerated data:
+  .venv/bin/python run.py --mode endpoints
+Output: results/figure_scripts/product_branches.pdf.
+For an explicit data source:
+  .venv/bin/python figure_scripts/plot_product_branches.py --data-dir results/endpoint_controls --output results/figure_scripts/product_branches.pdf
+
+The plotting entry point delegates to endpoint_controls/plot_figure.py. There
+is one implementation of the current three-panel figure. Its shared symmetric
+input is figure_scripts/figure_data/branch_trace.csv (225 samples). The asymmetric
+reference data and validation records are in endpoint_controls/reference_data/.
+There are 204 asymmetric samples: 58 for rho=2,n=2; 29 for rho=2,n=3;
+and 117 for rho=3,n=4. The last set contains both signs of epsilon, while the
+figure focuses on its epsilon<0 fold. Open circles are constant-scalar
+limits, diamonds are separated reflection predictions for the large-|epsilon| limits, and arrows show increasing
+|epsilon|. The star marks the fixed-theory excess example.
+
+A shorter rho=2,n=2 scan is in figure_scripts/figure_data/branch_r2_n2.csv.
+Input and generator hashes are recorded in
+figure_scripts/figure_data/product_branches_metadata.json.
+
+(U, PHI) PARTICLE-PICTURE FIGURES (SUPPLEMENT S3 AND S4)
+
+  .venv/bin/python uphi_figures/plot_uphi_figures.py
+Output: results/uphi_figures/uphi_tuning.pdf, uphi_reflections.pdf and
+uphi_figures_metadata.json (every number quoted in the two captions).
+Use --output-dir PATH to choose another directory. The script integrates the
+autonomous interior equations itself (DOP853, rtol 1e-12) in about 20 s and
+asserts the reference values quoted in the Supplement. See uphi_figures/README.txt.
+
+FIGURE TYPOGRAPHY
+
+All figures use figure_scripts/figure_style.py: LaTeX text
+(Computer Modern, amsmath) when latex and the cm-super fonts are installed, and
+Matplotlib's Computer Modern mathtext otherwise. ENTROPY_PRODUCTS_NO_TEX=1
+forces the fallback. The reference PDFs were made with LaTeX (TeX Live 2023).
+
+ENDPOINT FORMULAS AND NUMERICAL CONTROLS
+
+Separated reflection endpoint predictions alone:
+  .venv/bin/python run.py --only endpoint_formulas
+All asymmetric smooth-equation samples:
+  .venv/bin/python -m endpoint_controls.generate_branches branches
+Independent endpoint, fold, fixed-coupling and exact-formula checks:
+  .venv/bin/python -m endpoint_controls.generate_branches validate
+Both stages, with an explicit output directory:
+  .venv/bin/python -m endpoint_controls.generate_branches all --output-dir results/endpoint_controls
+
+The charges squared are (rho,1), couplings are (s,-rho*s), and phi0=0. The endpoint
+formulas use separated exponential reflections. At rho=3 and nu=3.85, independent
+full-interval integration gives two four-node solutions:
+  epsilon=-0.144697037796, eta=0.998206836831;
+  epsilon=-0.859702984757, eta=1.034173460486.
+Their charges and couplings agree; equal masses or asymptotic moduli are not
+imposed. The fold is at nu=3.7735199756, eta=0.9910842552.
+
+Inputs in endpoint_controls/inputs/ give the epsilon grids and coupling
+seeds. Their eta values never enter the regenerated solutions. Fresh
+rows include matching residual, energy error, node count and solver tolerance.
+The default DOP853 settings are rtol=1e-13, atol=1e-15, initial normalized time
+-25 and full-interval tail potential 1e-24. Validation also varies tolerances,
+checks the exact two-node formulas, and compares large-|epsilon| solutions with
+the limiting endpoint values. See the validation JSON and README in that folder.
+
+The reflection formulas fix the separated-exponential limits. They do not alone
+classify global branches or establish that every limiting coupling is a full
+window boundary: a folded branch has a coupling extremum at finite epsilon.
+The divergent-scalar endpoints are singular limits of regular finite-epsilon
+solutions. The symmetric e^4/64 and two-node value 4 describe the indicated
+endpoint sequences, not a classification of all entropy products.
+
+INTEGER RETURNS AND SUPPLEMENT FIGURE S5
+
+Complete reproduction from fresh solutions:
+  .venv/bin/python run.py --mode integers
+Plot the supplied reference records:
+  .venv/bin/python figure_scripts/plot_integer_return.py
+Output: results/figure_scripts/fold_return.pdf.
+Select explicit records with --integer-data-dir PATH on run.py or --data-dir
+PATH on the plot entry point. The complete integers mode solves the roots and
+131-sample curve, checks them with an independent integrator, then plots the
+fresh results. Fresh numerical files are in results/integer_controls/.
+
+The couplings are (s,-rho*s), charge squares (rho,1), and
+nu(nu+1)=rho*s*s/2. At nu=4, the reference return solutions are:
+  rho=1.1: epsilon=0.33961005902247, eta=0.99886326691494;
+  rho=1.2: epsilon=0.80100570394427, eta=0.98628250133554;
+  rho=5:   epsilon=-0.62897561708237, eta=1.07153225256190.
+All three have four scalar nodes. The separate standard-library integrator
+checks the rho=1.1 and rho=5 examples discussed in the supplement. The displayed figure
+shows both four-node legs at rho=5. The epsilon<0 leg folds near nu=3.77163416
+and approaches the separated reflection prediction
+(nu,eta)=(4.27997716185904,1.39032068779496); the epsilon>0 leg is monotone.
+
+Exact ratio thresholds for returns through nu=4 are 5/4 and 7/2; their
+endpoint equations and the numerical solutions are covered by the tests.
+A continuous connection between the branch point and the relevant endpoint
+forces a return. The endpoint calculation alone does not prove that global
+connection; continuation realizes it for the examples. A return alone also
+does not fix the sign of eta-1. See integer_controls/README.txt for conventions,
+solver details, reference data and scope. Supersymmetric-parent
+constructions are analytic arguments in the paper, not numerical outputs.
+
+SUPPLEMENT FIGURES
+
+Figures S2, S6, and S10:
+  .venv/bin/python figure_scripts/plot_supplement_figures.py
+Outputs: scalar_profile.pdf, amplitude_example.pdf and families.pdf in
+results/figure_scripts/. The script checks input hashes and solves no ODEs.
+Use --output-dir PATH to select another fresh directory.
+
+Figure S1:
+  .venv/bin/python figure_scripts/plot_deficit.py
+Output: results/figure_scripts/deficit.pdf. The input data are generated by
+  .venv/bin/python scientific_code/run.py --only plot_deficit
+
+OTHER NUMERICAL RESULTS AND TABLES
+
+Table S1 (two four-node solutions with equal charges, coupling and asymptotic
+modulus): the interior pair is checked by the run.py task
+endpoint_validation (in endpoint_controls/, distinct from the directory
+endpoint_validation/). The exterior
+collar map and lapse normalization are analytic, as described in the paper.
+
+Symmetric branches, Table S3, fixed coupling and finite scans:
+  .venv/bin/python scientific_code/run.py --only branch_trace fixed_coupling_control numerical_regime
+Reference data: scientific_code/data/generated/branches/.
+These tasks record 45 nonzero epsilon values for each n=3,...,7.
+
+Table S2 collocation and independent radial shooting:
+  .venv/bin/python scientific_code/run.py --only tuned_branch_bvp test_tuned_branch_bvp
+Reference data: scientific_code/data/generated/bvp/.
+The table selects order4_coarse (cutoff 3e-5, tolerance 1e-8), order8_fine
+(cutoff 1e-4, tolerance 1e-10), and shooting cutoffs 1e-5, 1e-7 at rtol 2e-13.
+
+Small-epsilon deficit and quartic coefficient:
+  .venv/bin/python scientific_code/run.py --only quartic half_interval_scan
+Exact higher-mode coefficients through n=20:
+  .venv/bin/python scientific_code/run.py --only higher_modes
+The latter may be expensive; its verified rational table is supplied in
+scientific_code/data/generated/higher_modes/higher_modes_results.tsv.
+
+Fixed unequal-coupling excess and independent constructions:
+  .venv/bin/python scientific_code/run.py --only asymmetric_excess asymmetric_branch_check asymmetric_collocation
+A shorter branch and profile plot:
+  .venv/bin/python scientific_code/run.py --only plot_excess
+Exterior orbit:
+  .venv/bin/python scientific_code/run.py --only orbit_scan
+
+TESTS AND VALIDATION SCOPE
+
+Integration, endpoint, integer-return, and update-runner tests:
+  .venv/bin/python -m unittest discover -s tests -v
+Scientific runner and output-path tests:
+  .venv/bin/python -m unittest discover -s scientific_code/tests -v
+
+Validation logs, with their dates, environments and scope, are in validation/
+and scientific_code/validation/. See scientific_code/docs/REPRODUCING.md and
+scientific_code/docs/CALCULATIONS.md for the covariant, exact-solution and
+near-horizon checks.

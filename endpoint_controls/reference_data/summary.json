@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-03",
+  "asymmetric_samples": 204,
+  "maximum_energy_error": 1.6420198534206065e-13,
+  "maximum_matching_residual": 5.242507816749509e-14,
+  "maximum_endpoint_eta_difference": 5.9495977033918734e-09,
+  "maximum_symmetric_eta_difference": 1.6266533675590722e-09,
+  "fixed_theory": [
+    {
+      "epsilon": -0.144697037795933,
+      "nu": 3.85,
+      "eta": 0.9982068368312444,
+      "rho": 3.0,
+      "residual": 4.505358267982107e-17,
+      "energy_error": 1.7763568394002505e-15,
+      "nodes": 4,
+      "end_time": 29.49226644832664,
+      "steps": 221,
+      "rtol": 1e-13,
+      "full_interval": true
+    },
+    {
+      "epsilon": -0.8597029847571271,
+      "nu": 3.85,
+      "eta": 1.0341734604855863,
+      "rho": 3.0,
+      "residual": 1.981226952801046e-15,
+      "energy_error": 5.795364188543317e-14,
+      "nodes": 4,
+      "end_time": 36.713898680751775,
+      "steps": 307,
+      "rtol": 1e-13,
+      "full_interval": true
+    }
+  ],
+  "fold": {
+    "epsilon": -0.37943621407650685,
+    "nu": 3.7735199755535,
+    "eta": 0.9910842551712261,
+    "rho": 3.0,
+    "residual": -3.570060913560269e-15,
+    "energy_error": 7.638334409421077e-14,
+    "nodes": 4,
+    "end_time": 1.9822942570249522,
+    "steps": 123,
+    "rtol": 1e-13,
+    "full_interval": false
+  },
+  "figure_size_inches": [
+    7.1,
+    2.55
+  ],
+  "figure_sha256": "6211113f88b6b6494a6c5a60ca99c793fc13fb6a329550f428b22af1b0e009cb"
+}

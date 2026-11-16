@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-03",
+  "scientific_files_byte_identical": 267,
+  "scientific_manifest_entries": 266,
+  "asymmetric_reference_comparison": {
+    "branch_s_-2s_n2.csv": {
+      "samples": 58,
+      "maximum_parameter_difference": 0.0
+    },
+    "branch_s_-2s_n3.csv": {
+      "samples": 29,
+      "maximum_parameter_difference": 0.0
+    },
+    "branch_s_-3s_n4.csv": {
+      "samples": 117,
+      "maximum_parameter_difference": 0.0
+    }
+  },
+  "fresh_figure_matches_reference": true,
+  "figure_sha256": "6211113f88b6b6494a6c5a60ca99c793fc13fb6a329550f428b22af1b0e009cb",
+  "tasks_available": 61,
+  "endpoint_pipeline_passed": true,
+  "scientific_tasks_rechecked": [
+    "quartic",
+    "half_interval_scan"
+  ],
+  "new_test_count": 18,
+  "scientific_runner_test_count": 12,
+  "all_tests_passed": true,
+  "full_scientific_suite_run": false,
+  "python_sources_parsed": 78,
+  "json_files_parsed": 85,
+  "manuscript_sources_included": false
+}

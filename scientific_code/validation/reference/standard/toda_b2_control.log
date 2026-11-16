@@ -1,0 +1,45 @@
+{
+  "exact_equations": [
+    "metric",
+    "scalar",
+    "constraint"
+  ],
+  "endpoint_phi_minus": "-epsilon",
+  "endpoint_area_radius_product": "V_eff(phi_star)",
+  "fixture": {
+    "alpha1": 4,
+    "alpha2": -6,
+    "Vstar": 1,
+    "bplus_squared": 5,
+    "exp_2epsilon": 1.5
+  },
+  "ivp_interval": [
+    0.99,
+    -0.99
+  ],
+  "ivp_comparisons": [
+    {
+      "rtol": 1e-10,
+      "atol": 1e-12,
+      "max_absolute_errors": {
+        "b": 5.726863427923945e-11,
+        "bprime": 4.620237525898574e-10,
+        "phi": 1.985091258038807e-10,
+        "j": 1.507609037609825e-10
+      },
+      "rhs_evaluations": 665
+    },
+    {
+      "rtol": 1e-12,
+      "atol": 1e-14,
+      "max_absolute_errors": {
+        "b": 1.2811973704174306e-12,
+        "bprime": 2.9613200780431725e-11,
+        "phi": 5.5734999948597874e-12,
+        "j": 5.787120782585475e-12
+      },
+      "rhs_evaluations": 986
+    }
+  ],
+  "scope": "Exact B2 formula and independent IVP; not an asymmetric BVP pipeline benchmark."
+}

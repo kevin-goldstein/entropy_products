@@ -1,0 +1,121 @@
+{
+  "revision": "1.0.0",
+  "path_base": "repository root",
+  "sources": [
+    {
+      "file": "figure_scripts/figure_data/branch_trace.csv",
+      "sha256": "9d6686deda528b600cafdeb8cd8865c68aef1f2989fd05f64f75b9185c69a3ae"
+    },
+    {
+      "file": "endpoint_controls/reference_data/branch_s_-2s_n3.csv",
+      "sha256": "f0ad8cb268dacdbf32d6ae1be1a2ebbe2736829dc4f26301b54311a3e161c50c"
+    },
+    {
+      "file": "endpoint_controls/reference_data/branch_s_-2s_n2.csv",
+      "sha256": "cc743cd05eb350b9e7d629bb4e032042633db697e02aa541a1cf9790860f30b2"
+    },
+    {
+      "file": "endpoint_controls/reference_data/branch_s_-3s_n4.csv",
+      "sha256": "85bd358c308ae59f8de17a1c8396ecaf46f03fa869f7aa9bd17ea98fd960c3c3"
+    },
+    {
+      "file": "endpoint_controls/reference_data/validation.json",
+      "sha256": "4cdf8a4036f3e6c53a030a4ca17e07c0599d1f24f8f54a111dbb8cedc7806fd7"
+    }
+  ],
+  "generators": [
+    {
+      "file": "endpoint_controls/plot_figure.py",
+      "sha256": "c151979eecbccf25bf70f216a2f145b52cef0a2a461efb5e336d2730b2be52b2"
+    },
+    {
+      "file": "endpoint_controls/endpoints.py",
+      "sha256": "f9c13936582a06ffe86f2b2fef1ad58c6243d1de78fd0fcb2ff09e6c44565ab2"
+    },
+    {
+      "file": "endpoint_controls/generate_branches.py",
+      "sha256": "f9cb65de8753a41d933425252e89e067032510968288d04e73dd968185f09427"
+    },
+    {
+      "file": "figure_scripts/plot_product_branches.py",
+      "sha256": "91088f88e944e2d7fcab067d0a54f42f7d4b31965be757bcb33f8479ce3c7a33"
+    },
+    {
+      "file": "figure_scripts/figure_style.py",
+      "sha256": "1ae73952b554017bcd51a4276dabb047f07bc768b90a7733d4afa6e2865f0203"
+    }
+  ],
+  "reference_pdf": {
+    "file": "figure_scripts/figures/product_branches.pdf",
+    "sha256": "04eff4dc8f5ad57dde2d9eaff8ae02f53716ad515347fec1fb321d1f04464425"
+  },
+  "export_formats": [
+    "pdf"
+  ],
+  "canvas_inches": [
+    7.1,
+    2.55
+  ],
+  "new_numerical_solutions": true,
+  "asymmetric_samples": 204,
+  "panels": [
+    {
+      "panel": "a",
+      "charges_squared": [
+        1,
+        1
+      ],
+      "nodes": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "samples_per_branch": 45,
+      "endpoint_markers": "analytic large-amplitude limits",
+      "large_n_endpoint_product": "exp(4)/64",
+      "couplings": "(alpha,-alpha)"
+    },
+    {
+      "panel": "b",
+      "charges_squared": [
+        2,
+        1
+      ],
+      "nodes": [
+        2,
+        3
+      ],
+      "sample_counts": [
+        58,
+        29
+      ],
+      "star": {
+        "nu": 2.192582403567252,
+        "eta": 1.0220531880176
+      },
+      "couplings": "(s,-2s)"
+    },
+    {
+      "panel": "c",
+      "charges_squared": [
+        3,
+        1
+      ],
+      "nodes": 4,
+      "displayed_side": "epsilon<0",
+      "reference_sample_count_both_sides": 117,
+      "fixed_nu": 3.85,
+      "fixed_products": [
+        0.9982068368312444,
+        1.0341734604855863
+      ],
+      "couplings": "(s,-3s)"
+    }
+  ],
+  "markers": "Open circles: constant-scalar limits; diamonds: analytic large-amplitude endpoints; arrows: increasing absolute amplitude; star: fixed-theory excess; red fold-panel points: two products at fixed nu.",
+  "interpolation": "Straight segments between computed samples; no fitted continuation.",
+  "scope": "Endpoint formulas describe the separated-exponential limit; coupling folds can occur at finite amplitude.",
+  "typography": "LaTeX (Computer Modern) via figure_scripts/figure_style.py; mathtext fallback without TeX"
+}
