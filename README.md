@@ -90,5 +90,9 @@ exterior limit; convergence of the metric is shown analytically in the paper.
 
 ## Citation and license
 
-Please cite the paper and this code; see [CITATION.cff](CITATION.cff).
+If you use this code or data, please cite the paper:
+K. Goldstein, V. Jejjala and S. Nampuri, *Entropy Products and the Extremal Limit
+That Never Comes*, [arXiv:2611.26628](https://arxiv.org/abs/2611.26628).
+The same reference is in [CITATION.cff](CITATION.cff), and GitHub's
+"Cite this repository" button gives it in APA and BibTeX form.
 The code is released under the [MIT License](LICENSE).

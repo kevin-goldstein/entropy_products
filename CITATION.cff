@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this software and the associated paper when using these calculations."
+message: "If you use this code or data, please cite the paper listed under preferred-citation."
 type: software
 title: "Entropy products and the extremal limit that never comes: scientific code and data"
 authors:
@@ -24,3 +24,21 @@ keywords:
   - entropy
   - numerical relativity
   - symbolic computation
+preferred-citation:
+  type: article
+  title: "Entropy Products and the Extremal Limit That Never Comes"
+  authors:
+    - family-names: Goldstein
+      given-names: Kevin
+    - family-names: Jejjala
+      given-names: Vishnu
+    - family-names: Nampuri
+      given-names: Suresh
+  year: 2026
+  month: 11
+  journal: "arXiv preprint"
+  url: "https://arxiv.org/abs/2611.26628"
+  identifiers:
+    - type: url
+      value: "https://arxiv.org/abs/2611.26628"
+      description: "arXiv:2611.26628"
