@@ -1,7 +1,8 @@
 # Entropy products and the extremal limit that never comes: code and data
 
 Code, reference data and figure scripts for the paper *Entropy Products and the
-Extremal Limit That Never Comes* by Kevin Goldstein, Vishnu Jejjala and Suresh Nampuri.
+Extremal Limit That Never Comes* by Kevin Goldstein, Vishnu Jejjala and Suresh Nampuri
+([arXiv:2611.26628](https://arxiv.org/abs/2611.26628)).
 
 The calculations concern Einstein–Maxwell–dilaton black holes with two regular
 horizons whose entropy product differs from the square of the extremal entropy:
